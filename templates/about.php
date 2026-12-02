@@ -25,11 +25,11 @@ $hp_servicios = home_url( '/services/' );
 				</p>
 
 				<h1 class="hp-hero__title">
-					Encontramos el cómo. <span class="hp-gradient-text">Construimos el camino.</span>
+					Conectamos marketing, ventas y tecnología en <span class="hp-gradient-text">un solo sistema de crecimiento.</span>
 				</h1>
 
 				<p class="hp-hero__lead">
-					HowPath Growth Systems es una firma de crecimiento digital. Integramos estrategia, tecnología, datos, creatividad y ejecución para convertir los retos de tu empresa en sistemas de crecimiento medibles.
+					HowPath Growth Systems diseña, implementa y opera sistemas de crecimiento digital para empresas medianas y grandes en México: estrategia, CRM y automatización, campañas, medición y creatividad.
 				</p>
 
 				<div class="hp-actions">
@@ -45,27 +45,26 @@ $hp_servicios = home_url( '/services/' );
 				<div class="hp-panel hp-route">
 					<div class="hp-panel__bar">
 						<span class="hp-panel__dots"><i></i><i></i><i></i></span>
-						<span class="hp-panel__name">howpath · del objetivo al resultado</span>
+						<span class="hp-panel__name">howpath · cómo trabajamos</span>
 					</div>
 
 					<div class="hp-route__stop">
-						<span class="hp-route__label">Intención</span>
-						<span class="hp-route__text">Sabes a dónde quiere llegar tu empresa.</span>
+						<span class="hp-route__label">1 · Diagnóstico</span>
+						<span class="hp-route__text">Analizamos canales, herramientas, procesos e indicadores.</span>
 					</div>
 
-					<div class="hp-route__path">
-						<span class="hp-route__line"></span>
-						<span class="hp-route__core">
-							<span class="hp-route__how">HOW</span>
-							<span class="hp-route__plus">+</span>
-							<span class="hp-route__pathword">PATH</span>
-						</span>
-						<span class="hp-route__line"></span>
+					<div class="hp-route__path"><span class="hp-route__line"></span></div>
+
+					<div class="hp-route__stop">
+						<span class="hp-route__label">2 · Implementación</span>
+						<span class="hp-route__text">Conectamos CRM, automatización, campañas y medición.</span>
 					</div>
+
+					<div class="hp-route__path"><span class="hp-route__line"></span></div>
 
 					<div class="hp-route__stop hp-route__stop--end">
-						<span class="hp-route__label">Resultado</span>
-						<span class="hp-route__text">Crecimiento medible, repetible y escalable.</span>
+						<span class="hp-route__label">3 · Medición</span>
+						<span class="hp-route__text">Reportamos resultados con indicadores de negocio.</span>
 					</div>
 				</div>
 			</div>
@@ -78,40 +77,35 @@ $hp_servicios = home_url( '/services/' );
 		<div class="hp-wrap">
 			<header class="hp-head hp-head--center">
 				<p class="hp-pill">Nuestro nombre</p>
-				<h2 class="hp-head__title">Dos palabras, una forma de trabajar</h2>
-				<p class="hp-head__text">Muchas empresas saben a dónde quieren llegar, pero no siempre conocen el camino correcto para lograrlo. Nuestro nombre resume cómo lo resolvemos.</p>
+				<h2 class="hp-head__title">Qué significa HowPath</h2>
 			</header>
 
-			<div class="hp-name">
+			<div class="hp-name hp-name--compact">
 				<article class="hp-name__card">
 					<span class="hp-name__word">HOW</span>
-					<h3 class="hp-name__title">El cómo</h3>
-					<p>La estrategia y el método. Analizamos, decidimos y encontramos la forma más eficiente de alcanzar un objetivo.</p>
-					<div class="hp-tags"><span>Estrategia</span><span>Método</span><span>Análisis</span><span>Decisiones</span></div>
+					<h3 class="hp-name__title">Estrategia y método</h3>
+					<p>Definimos qué debe hacer tu empresa, por qué y en qué orden.</p>
 				</article>
-
-				<span class="hp-name__join" aria-hidden="true">+</span>
 
 				<article class="hp-name__card hp-name__card--accent">
 					<span class="hp-name__word">PATH</span>
-					<h3 class="hp-name__title">El camino</h3>
-					<p>La ruta y la ejecución. Construimos los sistemas y hacemos el trabajo que lleva a tu empresa a crecer de forma sostenida.</p>
-					<div class="hp-tags"><span>Dirección</span><span>Implementación</span><span>Ejecución</span><span>Crecimiento</span></div>
+					<h3 class="hp-name__title">Implementación y ejecución</h3>
+					<p>Construimos el sistema y lo operamos hasta que genera resultados.</p>
 				</article>
 			</div>
 
-			<p class="hp-name__claim">No prometemos magia: <strong>prometemos método.</strong></p>
+			<p class="hp-name__claim">Cada recomendación se basa en datos y termina en un <strong>plan de implementación.</strong></p>
 		</div>
 	</section>
 
-	<!-- POR QUÉ EXISTIMOS -->
-	<section class="hp-section hp-section--card" id="por-que">
+	<!-- EL PROBLEMA QUE RESOLVEMOS -->
+	<section class="hp-section hp-section--card" id="problema">
 		<div class="hp-wrap hp-why">
 			<div class="hp-why__copy">
 				<header class="hp-head">
-					<p class="hp-pill">Por qué existimos</p>
-					<h2 class="hp-head__title">El crecimiento no se improvisa. Se construye.</h2>
-					<p class="hp-head__text">Muchas empresas invierten en marketing digital con acciones aisladas: una campaña aquí, una herramienta allá, un reporte que nadie usa para decidir. Marketing, ventas y tecnología trabajan por separado, y una parte de la inversión se pierde en el camino.</p>
+					<p class="hp-pill">El problema que resolvemos</p>
+					<h2 class="hp-head__title">Muchas empresas invierten en marketing sin un sistema que conecte esa inversión con sus ventas.</h2>
+					<p class="hp-head__text">Campañas, herramientas y reportes funcionan por separado. Marketing genera prospectos, ventas no siempre los atiende a tiempo y dirección no ve con claridad qué inversión produce ingresos.</p>
 				</header>
 
 				<ul class="hp-why__list">
@@ -122,78 +116,82 @@ $hp_servicios = home_url( '/services/' );
 				</ul>
 			</div>
 
-			<blockquote class="hp-manifesto">
-				<p class="hp-manifesto__label">Manifiesto</p>
-				<p>En HowPath creemos que siempre existe una forma mejor de crecer.</p>
-				<p>Pero encontrarla requiere más que ideas. Requiere estrategia, datos, tecnología, ejecución y mejora continua.</p>
-				<p>Por eso no trabajamos con soluciones aisladas. Diseñamos caminos completos: pensamos la estrategia, construimos el sistema y ejecutamos las acciones que convierten el crecimiento en algo medible, repetible y escalable.</p>
-				<p class="hp-manifesto__close">HowPath es el camino entre la intención y el resultado.</p>
-			</blockquote>
+			<div class="hp-matrix hp-fit">
+				<div class="hp-matrix__bar">
+					<span><i class="hp-matrix__dot" aria-hidden="true"></i> Nuestro enfoque</span>
+				</div>
+				<ul class="hp-fit__list">
+					<li><?php echo howpath_icon( 'check-circle' ); ?> Diagnóstico de tu operación antes de proponer acciones.</li>
+					<li><?php echo howpath_icon( 'check-circle' ); ?> Implementación de la tecnología necesaria: CRM, automatización y medición.</li>
+					<li><?php echo howpath_icon( 'check-circle' ); ?> Campañas y creatividad alineadas con tu proceso comercial.</li>
+					<li><?php echo howpath_icon( 'check-circle' ); ?> Reportes ejecutivos con indicadores de negocio, no solo de alcance.</li>
+				</ul>
+			</div>
 		</div>
 	</section>
 
-	<!-- CÓMO PENSAMOS -->
-	<section class="hp-section hp-section--ink" id="como-pensamos">
+	<!-- PRINCIPIOS -->
+	<section class="hp-section hp-section--ink" id="principios">
 		<div class="hp-wrap">
 			<header class="hp-head hp-head--center">
-				<p class="hp-pill">Cómo pensamos</p>
-				<h2 class="hp-head__title">Tres principios guían cada proyecto</h2>
+				<p class="hp-pill">Cómo trabajamos</p>
+				<h2 class="hp-head__title">Principios de trabajo</h2>
 			</header>
 
 			<ol class="hp-process hp-principles">
 				<li class="hp-process__item">
 					<span class="hp-process__num">1</span>
-					<h3>Pensar antes de ejecutar</h3>
-					<p>Entendemos el negocio, los objetivos y los recursos antes de proponer una sola acción. Así evitamos invertir en lo que no mueve los resultados.</p>
+					<h3>Diagnóstico primero</h3>
+					<p>Analizamos canales, herramientas, procesos e indicadores antes de recomendar cualquier acción.</p>
 				</li>
 				<li class="hp-process__item">
 					<span class="hp-process__num">2</span>
-					<h3>Construir antes de escalar</h3>
-					<p>Primero conectamos la tecnología, los procesos y la medición. Escalar sobre una base débil solo multiplica el desperdicio.</p>
+					<h3>Infraestructura antes de escalar</h3>
+					<p>Conectamos CRM, seguimiento y medición antes de aumentar la inversión publicitaria.</p>
 				</li>
 				<li class="hp-process__item">
 					<span class="hp-process__num">3</span>
-					<h3>Medir para mejorar</h3>
-					<p>Cada acción se mide por su impacto comercial. Lo que funciona se escala; lo que no, se corrige.</p>
+					<h3>Decisiones con datos</h3>
+					<p>Evaluamos cada acción por su impacto en prospectos calificados, ventas y rentabilidad.</p>
 				</li>
 			</ol>
 		</div>
 	</section>
 
-	<!-- PERSONALIDAD -->
-	<section class="hp-section hp-section--card" id="como-trabajamos">
+	<!-- QUÉ RECIBES -->
+	<section class="hp-section hp-section--card" id="entregables">
 		<div class="hp-wrap">
 			<header class="hp-head hp-head--center">
-				<p class="hp-pill">Cómo trabajamos</p>
-				<h2 class="hp-head__title">Un socio estratégico que también ejecuta</h2>
-				<p class="hp-head__text">Esto es lo que puedes esperar al trabajar con nosotros.</p>
+				<p class="hp-pill">Entregables</p>
+				<h2 class="hp-head__title">Qué recibes al trabajar con nosotros</h2>
+				<p class="hp-head__text">Según el alcance de cada proyecto.</p>
 			</header>
 
 			<div class="hp-traits">
 				<article class="hp-trait">
 					<span class="hp-trait__icon"><?php echo howpath_icon( 'route' ); ?></span>
-					<h3>Estratégicos</h3>
-					<p>Entendemos tus objetivos de negocio antes de proponer cualquier acción.</p>
+					<h3>Diagnóstico y plan</h3>
+					<p>Análisis de tu situación actual y un plan de crecimiento con prioridades.</p>
 				</article>
 				<article class="hp-trait">
-					<span class="hp-trait__icon"><?php echo howpath_icon( 'cpu' ); ?></span>
-					<h3>Técnicos</h3>
-					<p>Dominamos las plataformas, los datos y la automatización que sostienen el crecimiento.</p>
+					<span class="hp-trait__icon"><?php echo howpath_icon( 'layers' ); ?></span>
+					<h3>Implementación técnica</h3>
+					<p>CRM, automatizaciones, integraciones y tracking configurados.</p>
 				</article>
 				<article class="hp-trait">
-					<span class="hp-trait__icon"><?php echo howpath_icon( 'sliders' ); ?></span>
-					<h3>Claros</h3>
-					<p>Traducimos lo complejo en información que la dirección puede usar para decidir.</p>
+					<span class="hp-trait__icon"><?php echo howpath_icon( 'chart-line' ); ?></span>
+					<h3>Campañas y creatividad</h3>
+					<p>Gestión de pauta y producción de anuncios, copies y landing pages.</p>
 				</article>
 				<article class="hp-trait">
-					<span class="hp-trait__icon"><?php echo howpath_icon( 'bolt' ); ?></span>
-					<h3>Ejecutores</h3>
-					<p>No nos quedamos en el diagnóstico ni en la presentación: implementamos.</p>
+					<span class="hp-trait__icon"><?php echo howpath_icon( 'pie' ); ?></span>
+					<h3>Tableros para dirección</h3>
+					<p>Indicadores comerciales e informes ejecutivos para tomar decisiones.</p>
 				</article>
 				<article class="hp-trait">
 					<span class="hp-trait__icon"><?php echo howpath_icon( 'refresh' ); ?></span>
-					<h3>Evolutivos</h3>
-					<p>Medimos, aprendemos y mejoramos continuamente lo que construimos.</p>
+					<h3>Optimización continua</h3>
+					<p>Seguimiento de resultados y ajustes a campañas, procesos y tecnología.</p>
 				</article>
 			</div>
 		</div>
@@ -205,8 +203,8 @@ $hp_servicios = home_url( '/services/' );
 			<div class="hp-values__copy">
 				<header class="hp-head">
 					<p class="hp-pill">Para quién trabajamos</p>
-					<h2 class="hp-head__title">Empresas que crecieron y necesitan un sistema a su altura</h2>
-					<p class="hp-head__text">Trabajamos con empresas medianas y grandes en México que buscan soluciones estructuradas, y con los equipos directivos que toman las decisiones de crecimiento.</p>
+					<h2 class="hp-head__title">Empresas medianas y grandes que necesitan ordenar y escalar su crecimiento digital</h2>
+					<p class="hp-head__text">Trabajamos con los equipos directivos que toman las decisiones de crecimiento.</p>
 				</header>
 
 				<div class="hp-roles">
@@ -240,12 +238,12 @@ $hp_servicios = home_url( '/services/' );
 		<div class="hp-cta__glow hp-cta__glow--orange" aria-hidden="true"></div>
 		<div class="hp-cta__glow hp-cta__glow--slate" aria-hidden="true"></div>
 		<div class="hp-wrap hp-cta__inner">
-			<p class="hp-pill">Pensamos, construimos y ejecutamos</p>
+			<p class="hp-pill">Siguiente paso</p>
 			<h2 class="hp-cta__title">
-				¿Listo para encontrar<br>
-				<span class="hp-gradient-text">el camino de tu empresa?</span>
+				Hablemos de tu<br>
+				<span class="hp-gradient-text">operación digital</span>
 			</h2>
-			<p class="hp-cta__text">Cuéntanos tus objetivos y diseñemos juntos el sistema para alcanzarlos.</p>
+			<p class="hp-cta__text">Revisamos tu situación actual y te decimos por dónde empezar.</p>
 			<div class="hp-actions hp-actions--center">
 				<a class="hp-btn hp-btn--primary hp-btn--lg" href="<?php echo esc_url( $hp_contacto ); ?>">
 					Contáctanos <?php echo howpath_icon( 'arrow-right' ); ?>
