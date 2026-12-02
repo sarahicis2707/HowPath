@@ -8,8 +8,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-$hp_contacto  = home_url( '/contact/' );
-$hp_servicios = home_url( '/services/' );
+$hp_contacto = home_url( '/contact/' );
 ?>
 <div class="hp-home hp-home--bleed hp-about">
 
@@ -25,210 +24,177 @@ $hp_servicios = home_url( '/services/' );
 				</p>
 
 				<h1 class="hp-hero__title">
-					Conectamos marketing, ventas y tecnología en <span class="hp-gradient-text">un solo sistema de crecimiento.</span>
+					Ordenamos tu operación digital para que <span class="hp-gradient-text">cada peso cuente.</span>
 				</h1>
 
 				<p class="hp-hero__lead">
-					HowPath Growth Systems diseña, implementa y opera sistemas de crecimiento digital para empresas medianas y grandes en México: estrategia, CRM y automatización, campañas, medición y creatividad.
+					Acompañamos a equipos directivos en México diseñando, integrando y operando el sistema que une marketing, CRM y ventas.
 				</p>
 
 				<div class="hp-actions">
 					<a class="hp-btn hp-btn--primary" href="<?php echo esc_url( $hp_contacto ); ?>">
 						Contáctanos <?php echo howpath_icon( 'arrow-right' ); ?>
 					</a>
-					<a class="hp-btn hp-btn--ghost" href="<?php echo esc_url( $hp_servicios ); ?>">Ver servicios</a>
+					<a class="hp-btn hp-btn--ghost" href="#para-quien">¿Es para tu empresa?</a>
 				</div>
 			</div>
 
-			<div class="hp-hero__visual" aria-hidden="true">
-				<div class="hp-hero__glow"></div>
-				<div class="hp-panel hp-route">
-					<div class="hp-panel__bar">
-						<span class="hp-panel__dots"><i></i><i></i><i></i></span>
-						<span class="hp-panel__name">howpath · cómo trabajamos</span>
+			<div class="hp-hero__visual">
+				<div class="hp-hero__glow" aria-hidden="true"></div>
+				<div class="hp-panel hp-sys">
+					<div class="hp-sys__art" aria-hidden="true">
+						<svg class="hp-sys__svg" viewBox="0 0 560 300" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+							<defs>
+								<pattern id="hpSysGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+									<path d="M 28 0 L 0 0 0 28" fill="none" stroke="rgba(27, 46, 79, 0.55)" stroke-width="1"></path>
+								</pattern>
+								<radialGradient id="hpSysHalo" cx="50%" cy="50%" r="50%">
+									<stop offset="0%" stop-color="#FF5B2E" stop-opacity="0.35"></stop>
+									<stop offset="100%" stop-color="#FF5B2E" stop-opacity="0"></stop>
+								</radialGradient>
+							</defs>
+							<rect width="560" height="300" fill="url(#hpSysGrid)"></rect>
+							<circle cx="280" cy="150" r="120" fill="url(#hpSysHalo)"></circle>
+
+							<!-- Conexiones -->
+							<g class="hp-sys__links">
+								<path d="M 96 70 C 180 70 200 150 252 150"></path>
+								<path d="M 96 150 L 252 150"></path>
+								<path d="M 96 230 C 180 230 200 150 252 150"></path>
+								<path d="M 308 150 C 360 150 380 70 464 70"></path>
+								<path d="M 308 150 L 464 150"></path>
+								<path d="M 308 150 C 360 150 380 230 464 230"></path>
+							</g>
+							<g class="hp-sys__flow">
+								<path d="M 96 70 C 180 70 200 150 252 150"></path>
+								<path d="M 96 230 C 180 230 200 150 252 150"></path>
+								<path d="M 308 150 C 360 150 380 70 464 70"></path>
+								<path d="M 308 150 L 464 150"></path>
+							</g>
+
+							<!-- Nodos de entrada -->
+							<g class="hp-sys__node"><rect x="20" y="52" width="76" height="36" rx="9"></rect><text x="58" y="75">Pauta</text></g>
+							<g class="hp-sys__node"><rect x="20" y="132" width="76" height="36" rx="9"></rect><text x="58" y="155">Sitio web</text></g>
+							<g class="hp-sys__node"><rect x="20" y="212" width="76" height="36" rx="9"></rect><text x="58" y="235">Contenido</text></g>
+
+							<!-- Núcleo -->
+							<g class="hp-sys__core">
+								<rect x="244" y="114" width="72" height="72" rx="18"></rect>
+								<path d="M 266 132 V 168 M 294 132 V 168" class="hp-sys__h"></path>
+								<path d="M 266 152 C 274 146 286 146 294 152" class="hp-sys__h-curve"></path>
+							</g>
+
+							<!-- Nodos de salida -->
+							<g class="hp-sys__node"><rect x="464" y="52" width="76" height="36" rx="9"></rect><text x="502" y="75">CRM</text></g>
+							<g class="hp-sys__node hp-sys__node--accent"><rect x="464" y="132" width="76" height="36" rx="9"></rect><text x="502" y="155">Ventas</text></g>
+							<g class="hp-sys__node"><rect x="464" y="212" width="76" height="36" rx="9"></rect><text x="502" y="235">Analítica</text></g>
+						</svg>
 					</div>
 
-					<div class="hp-route__stop">
-						<span class="hp-route__label">1 · Diagnóstico</span>
-						<span class="hp-route__text">Analizamos canales, herramientas, procesos e indicadores.</span>
-					</div>
-
-					<div class="hp-route__path"><span class="hp-route__line"></span></div>
-
-					<div class="hp-route__stop">
-						<span class="hp-route__label">2 · Implementación</span>
-						<span class="hp-route__text">Conectamos CRM, automatización, campañas y medición.</span>
-					</div>
-
-					<div class="hp-route__path"><span class="hp-route__line"></span></div>
-
-					<div class="hp-route__stop hp-route__stop--end">
-						<span class="hp-route__label">3 · Medición</span>
-						<span class="hp-route__text">Reportamos resultados con indicadores de negocio.</span>
-					</div>
+					<ol class="hp-sys__steps">
+						<li><span>Paso 01</span>Diagnóstico</li>
+						<li><span>Paso 02</span>Integración</li>
+						<li><span>Paso 03</span>Medición</li>
+					</ol>
 				</div>
 			</div>
 
-		</div>
-	</section>
-
-	<!-- EL NOMBRE -->
-	<section class="hp-section hp-section--ink" id="nombre">
-		<div class="hp-wrap">
-			<header class="hp-head hp-head--center">
-				<p class="hp-pill">Nuestro nombre</p>
-				<h2 class="hp-head__title">Qué significa HowPath</h2>
-			</header>
-
-			<div class="hp-name hp-name--compact">
-				<article class="hp-name__card">
-					<span class="hp-name__word">HOW</span>
-					<h3 class="hp-name__title">Estrategia y método</h3>
-					<p>Definimos qué debe hacer tu empresa, por qué y en qué orden.</p>
-				</article>
-
-				<article class="hp-name__card hp-name__card--accent">
-					<span class="hp-name__word">PATH</span>
-					<h3 class="hp-name__title">Implementación y ejecución</h3>
-					<p>Construimos el sistema y lo operamos hasta que genera resultados.</p>
-				</article>
-			</div>
-
-			<p class="hp-name__claim">Cada recomendación se basa en datos y termina en un <strong>plan de implementación.</strong></p>
 		</div>
 	</section>
 
 	<!-- EL PROBLEMA QUE RESOLVEMOS -->
 	<section class="hp-section hp-section--card" id="problema">
-		<div class="hp-wrap hp-why">
-			<div class="hp-why__copy">
+		<div class="hp-wrap hp-problem">
+
+			<figure class="hp-problem__figure">
+				<div class="hp-problem__art" aria-hidden="true">
+					<svg class="hp-iso" viewBox="185 -25 290 270" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+						<defs>
+							<linearGradient id="hpIsoStroke" x1="0" y1="0" x2="1" y2="1">
+								<stop offset="0%" stop-color="#FF8863"></stop>
+								<stop offset="100%" stop-color="#FF5B2E"></stop>
+							</linearGradient>
+						</defs>
+						<g class="hp-iso__box"><path class="hp-iso__side" d="M334.3 122.2L357.2 135.4L357.2 47.4L334.3 34.2Z"/><path class="hp-iso__side hp-iso__side--r" d="M380.0 122.2L357.2 135.4L357.2 47.4L380.0 34.2Z"/><path class="hp-iso__top" d="M357.2 21.0L380.0 34.2L357.2 47.4L334.3 34.2Z"/></g>
+						<g class="hp-iso__box"><path class="hp-iso__side" d="M261.9 208.0L284.8 221.2L284.8 194.8L261.9 181.6Z"/><path class="hp-iso__side hp-iso__side--r" d="M456.2 122.2L284.8 221.2L284.8 194.8L456.2 95.8Z"/><path class="hp-iso__top" d="M433.4 82.6L456.2 95.8L284.8 194.8L261.9 181.6Z"/></g>
+						<g class="hp-iso__box"><path class="hp-iso__side" d="M277.1 133.2L429.6 221.2L429.6 194.8L277.1 106.8Z"/><path class="hp-iso__side hp-iso__side--r" d="M452.4 208.0L429.6 221.2L429.6 194.8L452.4 181.6Z"/><path class="hp-iso__top" d="M300.0 93.6L452.4 181.6L429.6 194.8L277.1 106.8Z"/></g>
+						<g class="hp-iso__box"><path class="hp-iso__side" d="M200.9 128.8L296.2 183.8L296.2 157.4L200.9 102.4Z"/><path class="hp-iso__side hp-iso__side--r" d="M319.1 170.6L296.2 183.8L296.2 157.4L319.1 144.2Z"/><path class="hp-iso__top" d="M223.8 89.2L319.1 144.2L296.2 157.4L200.9 102.4Z"/></g>
+						<g class="hp-iso__box"><path class="hp-iso__side" d="M242.8 87.0L265.7 100.2L265.7 73.8L242.8 60.6Z"/><path class="hp-iso__side hp-iso__side--r" d="M380.0 34.2L265.7 100.2L265.7 73.8L380.0 7.8Z"/><path class="hp-iso__top" d="M357.2 -5.4L380.0 7.8L265.7 73.8L242.8 60.6Z"/></g>
+						<g class="hp-iso__box"><path class="hp-iso__side" d="M334.3 210.2L357.2 223.4L357.2 91.4L334.3 78.2Z"/><path class="hp-iso__side hp-iso__side--r" d="M380.0 210.2L357.2 223.4L357.2 91.4L380.0 78.2Z"/><path class="hp-iso__top" d="M357.2 65.0L380.0 78.2L357.2 91.4L334.3 78.2Z"/></g>
+						<g class="hp-iso__box"><path class="hp-iso__side" d="M334.3 78.2L410.5 122.2L410.5 95.8L334.3 51.8Z"/><path class="hp-iso__side hp-iso__side--r" d="M433.4 109.0L410.5 122.2L410.5 95.8L433.4 82.6Z"/><path class="hp-iso__top" d="M357.2 38.6L433.4 82.6L410.5 95.8L334.3 51.8Z"/></g>
+					</svg>
+				</div>
+				<figcaption class="hp-problem__caption">
+					<span class="hp-problem__label">HOW + PATH</span>
+					Estrategia basada en datos (HOW) ejecutada sobre infraestructura real hasta generar ventas (PATH).
+				</figcaption>
+			</figure>
+
+			<div class="hp-problem__copy">
 				<header class="hp-head">
 					<p class="hp-pill">El problema que resolvemos</p>
-					<h2 class="hp-head__title">Muchas empresas invierten en marketing sin un sistema que conecte esa inversión con sus ventas.</h2>
-					<p class="hp-head__text">Campañas, herramientas y reportes funcionan por separado. Marketing genera prospectos, ventas no siempre los atiende a tiempo y dirección no ve con claridad qué inversión produce ingresos.</p>
+					<h2 class="hp-head__title">Cuando marketing y ventas operan por separado, el crecimiento se frena.</h2>
 				</header>
 
-				<ul class="hp-why__list">
-					<li><?php echo howpath_icon( 'arrow-right' ); ?> Inversión en marketing sin claridad sobre su retorno.</li>
-					<li><?php echo howpath_icon( 'arrow-right' ); ?> Prospectos que se pierden por falta de seguimiento.</li>
-					<li><?php echo howpath_icon( 'arrow-right' ); ?> Herramientas que no se comunican entre sí.</li>
-					<li><?php echo howpath_icon( 'arrow-right' ); ?> Reportes que no explican el impacto en las ventas.</li>
-				</ul>
-			</div>
-
-			<div class="hp-matrix hp-fit">
-				<div class="hp-matrix__bar">
-					<span><i class="hp-matrix__dot" aria-hidden="true"></i> Nuestro enfoque</span>
+				<div class="hp-problem__grid">
+					<article class="hp-mini-card">
+						<h3>Sin silos</h3>
+						<p>Conectamos pauta, CRM y seguimiento comercial en un solo flujo.</p>
+					</article>
+					<article class="hp-mini-card">
+						<h3>Sin reportes ciegos</h3>
+						<p>Medimos prospectos calificados y retorno, no métricas de vanidad.</p>
+					</article>
+					<article class="hp-mini-card">
+						<h3>Infraestructura primero</h3>
+						<p>Ordenamos la casa antes de acelerar la inversión publicitaria.</p>
+					</article>
+					<article class="hp-mini-card">
+						<h3>Acompañamiento continuo</h3>
+						<p>Operamos y optimizamos el sistema de forma continua contigo.</p>
+					</article>
 				</div>
-				<ul class="hp-fit__list">
-					<li><?php echo howpath_icon( 'check-circle' ); ?> Diagnóstico de tu operación antes de proponer acciones.</li>
-					<li><?php echo howpath_icon( 'check-circle' ); ?> Implementación de la tecnología necesaria: CRM, automatización y medición.</li>
-					<li><?php echo howpath_icon( 'check-circle' ); ?> Campañas y creatividad alineadas con tu proceso comercial.</li>
-					<li><?php echo howpath_icon( 'check-circle' ); ?> Reportes ejecutivos con indicadores de negocio, no solo de alcance.</li>
-				</ul>
 			</div>
-		</div>
-	</section>
 
-	<!-- PRINCIPIOS -->
-	<section class="hp-section hp-section--ink" id="principios">
-		<div class="hp-wrap">
-			<header class="hp-head hp-head--center">
-				<p class="hp-pill">Cómo trabajamos</p>
-				<h2 class="hp-head__title">Principios de trabajo</h2>
-			</header>
-
-			<ol class="hp-process hp-principles">
-				<li class="hp-process__item">
-					<span class="hp-process__num">1</span>
-					<h3>Diagnóstico primero</h3>
-					<p>Analizamos canales, herramientas, procesos e indicadores antes de recomendar cualquier acción.</p>
-				</li>
-				<li class="hp-process__item">
-					<span class="hp-process__num">2</span>
-					<h3>Infraestructura antes de escalar</h3>
-					<p>Conectamos CRM, seguimiento y medición antes de aumentar la inversión publicitaria.</p>
-				</li>
-				<li class="hp-process__item">
-					<span class="hp-process__num">3</span>
-					<h3>Decisiones con datos</h3>
-					<p>Evaluamos cada acción por su impacto en prospectos calificados, ventas y rentabilidad.</p>
-				</li>
-			</ol>
-		</div>
-	</section>
-
-	<!-- QUÉ RECIBES -->
-	<section class="hp-section hp-section--card" id="entregables">
-		<div class="hp-wrap">
-			<header class="hp-head hp-head--center">
-				<p class="hp-pill">Entregables</p>
-				<h2 class="hp-head__title">Qué recibes al trabajar con nosotros</h2>
-				<p class="hp-head__text">Según el alcance de cada proyecto.</p>
-			</header>
-
-			<div class="hp-traits">
-				<article class="hp-trait">
-					<span class="hp-trait__icon"><?php echo howpath_icon( 'route' ); ?></span>
-					<h3>Diagnóstico y plan</h3>
-					<p>Análisis de tu situación actual y un plan de crecimiento con prioridades.</p>
-				</article>
-				<article class="hp-trait">
-					<span class="hp-trait__icon"><?php echo howpath_icon( 'layers' ); ?></span>
-					<h3>Implementación técnica</h3>
-					<p>CRM, automatizaciones, integraciones y tracking configurados.</p>
-				</article>
-				<article class="hp-trait">
-					<span class="hp-trait__icon"><?php echo howpath_icon( 'chart-line' ); ?></span>
-					<h3>Campañas y creatividad</h3>
-					<p>Gestión de pauta y producción de anuncios, copies y landing pages.</p>
-				</article>
-				<article class="hp-trait">
-					<span class="hp-trait__icon"><?php echo howpath_icon( 'pie' ); ?></span>
-					<h3>Tableros para dirección</h3>
-					<p>Indicadores comerciales e informes ejecutivos para tomar decisiones.</p>
-				</article>
-				<article class="hp-trait">
-					<span class="hp-trait__icon"><?php echo howpath_icon( 'refresh' ); ?></span>
-					<h3>Optimización continua</h3>
-					<p>Seguimiento de resultados y ajustes a campañas, procesos y tecnología.</p>
-				</article>
-			</div>
 		</div>
 	</section>
 
 	<!-- PARA QUIÉN -->
 	<section class="hp-section hp-section--ink" id="para-quien">
-		<div class="hp-wrap hp-values">
-			<div class="hp-values__copy">
-				<header class="hp-head">
-					<p class="hp-pill">Para quién trabajamos</p>
-					<h2 class="hp-head__title">Empresas medianas y grandes que necesitan ordenar y escalar su crecimiento digital</h2>
-					<p class="hp-head__text">Trabajamos con los equipos directivos que toman las decisiones de crecimiento.</p>
-				</header>
+		<div class="hp-wrap">
+			<header class="hp-head">
+				<p class="hp-pill">Para quién trabajamos</p>
+				<h2 class="hp-head__title">Diseñado para los equipos que deciden el crecimiento</h2>
+			</header>
 
-				<div class="hp-roles">
-					<span>CEO y dirección general</span>
-					<span>Dirección comercial</span>
-					<span>Dirección de marketing</span>
-					<span>Dirección de tecnología</span>
-					<span>Transformación digital</span>
+			<div class="hp-aud">
+				<input class="hp-aud__radio" type="radio" name="hp-aud" id="hp-aud-1" checked>
+				<input class="hp-aud__radio" type="radio" name="hp-aud" id="hp-aud-2">
+				<input class="hp-aud__radio" type="radio" name="hp-aud" id="hp-aud-3">
+
+				<div class="hp-aud__tabs">
+					<label class="hp-aud__tab hp-aud__tab--1" for="hp-aud-1">CEO y Dirección General <?php echo howpath_icon( 'arrow-right' ); ?></label>
+					<label class="hp-aud__tab hp-aud__tab--2" for="hp-aud-2">Dirección Comercial <?php echo howpath_icon( 'arrow-right' ); ?></label>
+					<label class="hp-aud__tab hp-aud__tab--3" for="hp-aud-3">Dirección de Marketing y TI <?php echo howpath_icon( 'arrow-right' ); ?></label>
 				</div>
 
-				<a class="hp-link hp-about__services-link" href="<?php echo esc_url( $hp_servicios ); ?>">Conoce nuestras cinco áreas de servicio <?php echo howpath_icon( 'arrow-right' ); ?></a>
-			</div>
-
-			<div class="hp-matrix hp-fit">
-				<div class="hp-matrix__bar">
-					<span><i class="hp-matrix__dot" aria-hidden="true"></i> HowPath es para ti si…</span>
+				<div class="hp-aud__cards">
+					<article class="hp-aud__card hp-aud__card--1">
+						<p class="hp-aud__kicker">Visibilidad de negocio</p>
+						<h3>Claridad sobre retorno e ingresos reales</h3>
+						<p>Si inviertes en canales digitales pero nadie puede explicarte qué porcentaje se convierte en ventas cerradas, construimos los tableros y la trazabilidad que tu dirección necesita.</p>
+					</article>
+					<article class="hp-aud__card hp-aud__card--2">
+						<p class="hp-aud__kicker">Velocidad comercial</p>
+						<h3>Prospectos calificados y seguimiento puntual</h3>
+						<p>Eliminamos las fugas entre marketing y ventas automatizando la asignación, calificación y recordatorios en tu CRM para que tu equipo cierre más.</p>
+					</article>
+					<article class="hp-aud__card hp-aud__card--3">
+						<p class="hp-aud__kicker">Arquitectura integrada</p>
+						<h3>Herramientas conectadas sin fricción</h3>
+						<p>Integramos pauta, sitio web, CRM y analítica en un ecosistema limpio y escalable que crece al ritmo real de tu empresa.</p>
+					</article>
 				</div>
-				<ul class="hp-fit__list">
-					<li><?php echo howpath_icon( 'check-circle' ); ?> Inviertes en marketing, pero no sabes con claridad qué canal genera ventas.</li>
-					<li><?php echo howpath_icon( 'check-circle' ); ?> Generas prospectos que tu equipo comercial no alcanza a atender o dar seguimiento.</li>
-					<li><?php echo howpath_icon( 'check-circle' ); ?> Tus herramientas de marketing, ventas y datos no están conectadas.</li>
-					<li><?php echo howpath_icon( 'check-circle' ); ?> Tu empresa creció, pero tu infraestructura digital no lo hizo al mismo ritmo.</li>
-					<li><?php echo howpath_icon( 'check-circle' ); ?> Necesitas información confiable para tomar decisiones comerciales.</li>
-				</ul>
 			</div>
 		</div>
 	</section>
@@ -240,15 +206,13 @@ $hp_servicios = home_url( '/services/' );
 		<div class="hp-wrap hp-cta__inner">
 			<p class="hp-pill">Siguiente paso</p>
 			<h2 class="hp-cta__title">
-				Hablemos de tu<br>
-				<span class="hp-gradient-text">operación digital</span>
+				Hablemos de tu <span class="hp-gradient-text">operación digital</span>
 			</h2>
-			<p class="hp-cta__text">Revisamos tu situación actual y te decimos por dónde empezar.</p>
+			<p class="hp-cta__text">Revisamos tu situación actual y te decimos exactamente por dónde empezar.</p>
 			<div class="hp-actions hp-actions--center">
 				<a class="hp-btn hp-btn--primary hp-btn--lg" href="<?php echo esc_url( $hp_contacto ); ?>">
 					Contáctanos <?php echo howpath_icon( 'arrow-right' ); ?>
 				</a>
-				<a class="hp-btn hp-btn--ghost hp-btn--lg" href="<?php echo esc_url( $hp_servicios ); ?>">Ver servicios</a>
 			</div>
 		</div>
 	</section>
