@@ -1,0 +1,6 @@
+{
+  "page_id": 26,
+  "description": "Publica el nuevo diseño de Servicios: la página 26 pasa a mostrar el shortcode [howpath_services]. La versión anterior con Spectra queda en las revisiones de WordPress.",
+  "expect_modified": "2026-11-10 18:54:07",
+  "set_content": "<!-- wp:shortcode -->\n[howpath_services]\n<!-- /wp:shortcode -->"
+}
