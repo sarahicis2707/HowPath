@@ -2,7 +2,7 @@
 /**
  * Plugin Name: HowPath Page
  * Description: Aplica a las páginas de HowPath los cambios de contenido guardados en GitHub (carpeta content-changes) y muestra el shortcode [howpath_home].
- * Version: 0.5.0
+ * Version: 0.6.0
  * Author: HowPath
  */
 
@@ -20,6 +20,7 @@ function howpath_page_shortcodes() {
 	return array(
 		23 => 'howpath_home',
 		24 => 'howpath_about',
+		26 => 'howpath_services',
 	);
 }
 
@@ -295,3 +296,11 @@ function howpath_about_shortcode() {
 	return ob_get_clean();
 }
 add_shortcode( 'howpath_about', 'howpath_about_shortcode' );
+
+function howpath_services_shortcode() {
+	wp_enqueue_style( 'howpath-page' );
+	ob_start();
+	include plugin_dir_path( __FILE__ ) . 'templates/services.php';
+	return ob_get_clean();
+}
+add_shortcode( 'howpath_services', 'howpath_services_shortcode' );

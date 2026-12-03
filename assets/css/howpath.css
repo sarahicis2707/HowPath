@@ -1756,3 +1756,202 @@ body:has(.hp-home--bleed) {
 	.hp-home .hp-sys__steps { padding: 16px; }
 	.hp-home .hp-aud__card { opacity: 1; }
 }
+
+/* =========================================================
+   SERVICIOS  [howpath_services]
+   ========================================================= */
+
+.hp-svcs__hero { padding-block: clamp(72px, 8vw, 120px); }
+
+.hp-svcs__intro {
+	position: relative;
+	z-index: 1;
+	text-align: center;
+}
+
+.hp-svcs .hp-hero__title {
+	max-width: 1000px;
+	margin-inline: auto;
+	font-size: clamp(36px, 4.2vw, 76px);
+	line-height: 1.08;
+}
+
+.hp-svcs .hp-hero__lead { margin-inline: auto; }
+
+.hp-svcs__index {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 12px;
+	margin-top: 40px;
+}
+
+.hp-svcs__index a {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	padding: 12px 20px 12px 12px;
+	border: 1px solid var(--hp-border);
+	border-radius: 999px;
+	background: rgba(17, 23, 38, 0.85);
+	color: var(--hp-cream);
+	font-family: var(--hp-display);
+	font-size: 16px;
+	font-weight: 600;
+	transition: border-color .2s ease, background-color .2s ease;
+}
+
+.hp-svcs__index a span {
+	display: grid;
+	place-items: center;
+	width: 28px;
+	height: 28px;
+	border-radius: 50%;
+	background: rgba(255, 91, 46, 0.15);
+	color: var(--hp-orange);
+	font-size: 13px;
+	font-weight: 700;
+}
+
+.hp-svcs__index a:hover,
+.hp-svcs__index a:focus-visible {
+	border-color: var(--hp-orange);
+	background: var(--hp-surface-2);
+	color: var(--hp-cream);
+}
+
+/* Un recuadro por servicio */
+.hp-home .hp-svc-list .hp-wrap {
+	display: grid;
+	gap: clamp(20px, 2vw, 28px);
+}
+
+.hp-home .hp-svc {
+	display: grid;
+	grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+	gap: clamp(28px, 4vw, 72px);
+	padding: clamp(28px, 3.4vw, 52px);
+	border: 1px solid var(--hp-border);
+	border-radius: 22px;
+	background: var(--hp-surface);
+	box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.7);
+	scroll-margin-top: 100px;
+	transition: border-color .3s ease;
+}
+
+.hp-home .hp-svc:hover,
+.hp-home .hp-svc:target { border-color: rgba(255, 91, 46, 0.55); }
+
+.hp-home .hp-svc__num {
+	color: var(--hp-orange);
+	font-family: var(--hp-display);
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 1;
+}
+
+.hp-home .hp-svc__name {
+	margin-top: 10px;
+	font-size: clamp(36px, 3.4vw, 56px);
+	line-height: 1;
+}
+
+.hp-home .hp-svc__kicker {
+	margin-top: 10px;
+	color: var(--hp-orange);
+	font-size: 13px;
+	font-weight: 600;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+}
+
+.hp-home .hp-svc__problem {
+	margin-top: 24px;
+	padding: 12px 16px;
+	border-left: 3px solid var(--hp-orange);
+	border-radius: 0 10px 10px 0;
+	background: rgba(255, 91, 46, 0.07);
+	color: var(--hp-cream);
+	font-size: 15px;
+	font-weight: 500;
+}
+
+.hp-home .hp-svc__problem span { color: var(--hp-orange); font-weight: 700; }
+
+.hp-home .hp-svc__text {
+	margin-top: 18px;
+	color: var(--hp-text);
+	font-size: clamp(16px, 1.2vw, 18px);
+	line-height: 1.65;
+}
+
+.hp-home .hp-svc__details {
+	align-self: center;
+	padding: clamp(20px, 2vw, 28px);
+	border: 1px solid var(--hp-border);
+	border-radius: 16px;
+	background: var(--hp-card);
+}
+
+.hp-home .hp-svc__label {
+	color: var(--hp-muted);
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+}
+
+.hp-home .hp-svc__list {
+	display: grid;
+	gap: 12px;
+	margin-top: 14px;
+}
+
+.hp-home .hp-svc__list li {
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+	color: var(--hp-cream);
+	font-size: 15px;
+	line-height: 1.5;
+}
+
+.hp-home .hp-svc__list .hp-icon {
+	margin-top: 3px;
+	color: var(--hp-orange);
+}
+
+.hp-home .hp-svc__outcome {
+	margin-top: 22px;
+	padding-top: 18px;
+	border-top: 1px solid var(--hp-border);
+	color: var(--hp-cream);
+	font-family: var(--hp-display);
+	font-size: clamp(17px, 1.3vw, 20px);
+	font-weight: 600;
+	line-height: 1.35;
+}
+
+.hp-home .hp-svc__outcome span {
+	display: block;
+	margin-bottom: 6px;
+	color: var(--hp-orange);
+	font-family: var(--hp-body);
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+}
+
+@media (max-width: 1000px) {
+	.hp-home .hp-svc { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 767px) {
+	.hp-svcs__index a { padding: 10px 16px 10px 10px; font-size: 14px; }
+}
+
+@media (max-width: 600px) {
+	.hp-home .hp-svc { padding: 22px 18px; border-radius: 18px; }
+	.hp-home .hp-svc__details { padding: 18px 16px; }
+}
