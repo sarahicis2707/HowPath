@@ -46,82 +46,27 @@ $hp_servicios = home_url( '/services/' );
 				</ul>
 			</div>
 
-			<div class="hp-hero__visual" aria-hidden="true">
-				<div class="hp-hero__glow"></div>
-
-				<div class="hp-float hp-float--top">
-					<span class="hp-float__icon"><?php echo howpath_icon( 'trend-up' ); ?></span>
-					<span>
-						<span class="hp-float__label">Atribución</span>
-						<span class="hp-float__value">Por canal y campaña</span>
-					</span>
-				</div>
-
-				<div class="hp-panel">
-					<div class="hp-panel__bar">
-						<span class="hp-panel__dots"><i></i><i></i><i></i></span>
-						<span class="hp-panel__name">howpath · panel de crecimiento</span>
-						<span class="hp-panel__chip">Vista ilustrativa</span>
-					</div>
-
-					<div class="hp-panel__metrics">
-						<div class="hp-metric">
-							<span class="hp-metric__label">Tráfico calificado</span>
-							<span class="hp-metric__bars"><i style="height:35%"></i><i style="height:55%"></i><i style="height:48%"></i><i style="height:72%"></i><i style="height:90%"></i></span>
-						</div>
-						<div class="hp-metric">
-							<span class="hp-metric__label">Prospectos calificados</span>
-							<span class="hp-metric__bars"><i style="height:30%"></i><i style="height:42%"></i><i style="height:60%"></i><i style="height:66%"></i><i style="height:84%"></i></span>
-						</div>
-						<div class="hp-metric">
-							<span class="hp-metric__label">Costo de adquisición</span>
-							<span class="hp-metric__bars hp-metric__bars--down"><i style="height:88%"></i><i style="height:74%"></i><i style="height:66%"></i><i style="height:52%"></i><i style="height:40%"></i></span>
-						</div>
-					</div>
-
-					<div class="hp-chart">
-						<div class="hp-chart__head">
-							<span><?php echo howpath_icon( 'chart-line' ); ?> Recorrido del embudo comercial</span>
-							<span class="hp-chart__tag">Marketing + ventas</span>
-						</div>
-						<svg class="hp-chart__svg" viewBox="0 0 520 220" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-							<defs>
-								<pattern id="hpInnerGrid" width="40" height="40" patternUnits="userSpaceOnUse">
-									<path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(27, 46, 79, 0.45)" stroke-width="1"></path>
-								</pattern>
-								<linearGradient id="hpOrangeArea" x1="0" y1="0" x2="0" y2="1">
-									<stop offset="0%" stop-color="#FF5B2E" stop-opacity="0.30"></stop>
-									<stop offset="60%" stop-color="#FF5B2E" stop-opacity="0.07"></stop>
-									<stop offset="100%" stop-color="#FF5B2E" stop-opacity="0"></stop>
-								</linearGradient>
-							</defs>
-							<rect width="100%" height="100%" fill="url(#hpInnerGrid)"></rect>
-							<line x1="20" y1="90" x2="500" y2="90" stroke="#1B2A47" stroke-width="1.5" stroke-dasharray="4 4"></line>
-							<text x="30" y="84" fill="#94A3B8" font-size="10" font-family="Inter, sans-serif">OBJETIVO COMERCIAL</text>
-							<path class="hp-chart__area" d="M 25 185 L 85 155 L 135 175 L 185 125 L 235 145 L 280 100 L 320 115 L 475 35 L 475 210 L 25 210 Z" fill="url(#hpOrangeArea)"></path>
-							<path class="hp-chart__line" pathLength="1" d="M 25 185 L 85 155 L 135 175 L 185 125 L 235 145 L 280 100 L 320 115 L 475 35" stroke="#FF5B2E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"></path>
-							<circle class="hp-chart__dot hp-chart__dot--1" cx="85" cy="155" r="3.5" fill="#0A0E1A" stroke="#FF5B2E" stroke-width="2"></circle>
-							<circle class="hp-chart__dot hp-chart__dot--2" cx="185" cy="125" r="3.5" fill="#0A0E1A" stroke="#FF5B2E" stroke-width="2"></circle>
-							<circle class="hp-chart__dot hp-chart__dot--3" cx="280" cy="100" r="3.5" fill="#0A0E1A" stroke="#FF5B2E" stroke-width="2"></circle>
-							<g class="hp-chart__peak">
-								<path d="M 463.3 29.8 L 483.9 30.4 L 472.5 47.6" fill="none" stroke="#FF5B2E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"></path>
-								<circle class="hp-chart__pulse" cx="475" cy="35" r="9" fill="#FF5B2E" opacity="0.35"></circle>
-								<circle cx="475" cy="35" r="3.5" fill="#F5EFDF"></circle>
-							</g>
-						</svg>
-						<div class="hp-chart__stages">
-							<span>Diagnóstico</span><span>Implementación</span><span>Captación</span><span>Optimización</span><span class="is-accent">Escala</span>
-						</div>
-					</div>
-				</div>
-
-				<div class="hp-float hp-float--bottom">
-					<span class="hp-float__icon hp-float__icon--accent"><?php echo howpath_icon( 'target' ); ?></span>
-					<span>
-						<span class="hp-float__label">Seguimiento</span>
-						<span class="hp-float__value">Automatizado de punta a punta</span>
-					</span>
-				</div>
+			<div class="hp-hero__visual hp-hero__visual--arrow" aria-hidden="true">
+				<svg class="hp-chart__svg" viewBox="0 0 520 220" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+					<defs>
+					<linearGradient id="hpOrangeArea" x1="0" y1="0" x2="0" y2="1">
+					<stop offset="0%" stop-color="#FF5B2E" stop-opacity="0.30"></stop>
+					<stop offset="60%" stop-color="#FF5B2E" stop-opacity="0.07"></stop>
+					<stop offset="100%" stop-color="#FF5B2E" stop-opacity="0"></stop>
+					</linearGradient>
+					</defs>
+					<line x1="20" y1="90" x2="500" y2="90" stroke="#2a3d5c" stroke-width="1.5" stroke-dasharray="4 6"></line>
+					<path class="hp-chart__area" d="M 25 185 L 85 155 L 135 175 L 185 125 L 235 145 L 280 100 L 320 115 L 475 35 L 475 210 L 25 210 Z" fill="url(#hpOrangeArea)"></path>
+					<path class="hp-chart__line" pathLength="1" d="M 25 185 L 85 155 L 135 175 L 185 125 L 235 145 L 280 100 L 320 115 L 475 35" stroke="#FF5B2E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"></path>
+					<circle class="hp-chart__dot hp-chart__dot--1" cx="85" cy="155" r="3.5" fill="#0A0E1A" stroke="#FF5B2E" stroke-width="2"></circle>
+					<circle class="hp-chart__dot hp-chart__dot--2" cx="185" cy="125" r="3.5" fill="#0A0E1A" stroke="#FF5B2E" stroke-width="2"></circle>
+					<circle class="hp-chart__dot hp-chart__dot--3" cx="280" cy="100" r="3.5" fill="#0A0E1A" stroke="#FF5B2E" stroke-width="2"></circle>
+					<g class="hp-chart__peak">
+					<path d="M 463.3 29.8 L 483.9 30.4 L 472.5 47.6" fill="none" stroke="#FF5B2E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"></path>
+					<circle class="hp-chart__pulse" cx="475" cy="35" r="9" fill="#FF5B2E" opacity="0.35"></circle>
+					<circle cx="475" cy="35" r="3.5" fill="#F5EFDF"></circle>
+					</g>
+				</svg>
 			</div>
 
 		</div>
