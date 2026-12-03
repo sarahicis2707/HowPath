@@ -16,10 +16,10 @@ $hp_facebook  = 'https://www.facebook.com/HowPath/';
 $hp_instagram = 'https://www.instagram.com/how_path/';
 
 $hp_faqs = array(
-	array( '¿Cómo inicio un proyecto con ustedes?', 'Para iniciar, es fundamental realizar una consulta. Contacta con nosotros y analizaremos tus necesidades y objetivos específicos.' ),
+	array( '¿Cómo inicio un proyecto con ustedes?', 'Escríbenos o llena el formulario. Empezamos con una conversación sobre tus objetivos y tu situación actual.' ),
 	array( '¿Cuánto tiempo toman los proyectos?', 'La duración varía según el proyecto, pero generalmente comenzamos con un diagnóstico que nos permite establecer un cronograma claro.' ),
-	array( '¿Qué tipo de empresas trabajan con ustedes?', 'Nos enfocamos en empresas medianas y grandes que buscan mejorar su presencia digital y conectar estrategia, tecnología y creatividad.' ),
-	array( '¿Ofrecen soporte post-implementación?', 'Sí, brindamos apoyo continuo para la mejora y optimización de las estrategias implementadas, asegurando resultados sostenibles.' ),
+	array( '¿Qué tipo de empresas trabajan con ustedes?', 'Nos enfocamos en empresas medianas y grandes que necesitan conectar su marketing con sus ventas.' ),
+	array( '¿Ofrecen soporte post-implementación?', 'Sí, damos seguimiento y optimizamos lo que implementamos para mejorar los resultados de forma continua.' ),
 );
 ?>
 <div class="hp-home hp-home--bleed hp-contact">
@@ -33,7 +33,7 @@ $hp_faqs = array(
 				Conecta con nosotros
 			</p>
 			<h1 class="hp-hero__title">
-				Estamos aquí para <span class="hp-gradient-text">ayudarte a crecer</span>
+				Cuéntanos qué quieres <span class="hp-gradient-text">lograr</span>
 			</h1>
 			<p class="hp-hero__lead">
 				Déjanos tus datos y estaremos en contacto para hablar de tu proyecto y necesidades específicas.
@@ -46,7 +46,7 @@ $hp_faqs = array(
 		<div class="hp-wrap hp-contact__layout">
 
 			<div class="hp-contact__form">
-				<h2 class="hp-contact__title">Contáctanos</h2>
+				<h2 class="hp-contact__title">Cuéntanos sobre tu proyecto</h2>
 				<p class="hp-contact__text">Completa el formulario y nuestro equipo se pondrá en contacto contigo a la brevedad.</p>
 				<div class="hp-contact__form-body">
 					<?php echo do_shortcode( "[sureforms id='309']" ); ?>
@@ -93,7 +93,6 @@ $hp_faqs = array(
 	<section class="hp-section hp-section--card" id="preguntas-frecuentes">
 		<div class="hp-wrap hp-faq">
 			<header class="hp-head hp-head--center">
-				<p class="hp-pill">Dudas comunes</p>
 				<h2 class="hp-head__title">Preguntas frecuentes</h2>
 				<p class="hp-head__text">Aquí respondemos las dudas más comunes sobre nuestros servicios y procesos.</p>
 			</header>

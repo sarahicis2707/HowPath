@@ -35,3 +35,91 @@
 .site-footer .site-primary-footer-wrap .site-primary-footer-inner-wrap {
 	max-width: var(--hp-max) !important;
 }
+
+/* Franja de contacto antes del pie de página (includes/footer.php) */
+.hp-footer-band {
+	padding: 40px var(--hp-gutter);
+	border-top: 1px solid rgba(27, 46, 79, 0.6);
+	background: #0A0E1A;
+	font-family: Inter, system-ui, sans-serif;
+}
+
+.hp-footer-band__inner {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 24px;
+	max-width: var(--hp-max);
+	margin: 0 auto;
+}
+
+.hp-footer-band p { margin: 0; }
+
+.hp-footer-band__slogan {
+	color: #F5EFDF;
+	font-family: "Space Grotesk", Inter, sans-serif;
+	font-size: clamp(20px, 1.8vw, 28px);
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	line-height: 1.2;
+}
+
+.hp-footer-band__slogan span { color: #FF5B2E; }
+
+.hp-footer-band__name {
+	margin-top: 6px !important;
+	color: #94A3B8;
+	font-size: 13px;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+.hp-footer-band__contact {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px 24px;
+}
+
+.hp-footer-band a,
+.hp-footer-band a:hover,
+.hp-footer-band a:focus {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	color: #CBD5E1;
+	font-size: 14px;
+	font-weight: 500;
+	text-decoration: none !important;
+	transition: color .2s ease;
+}
+
+.hp-footer-band a:hover,
+.hp-footer-band a:focus-visible { color: #FF5B2E; }
+
+.hp-footer-band .hp-icon {
+	width: 1.15em;
+	height: 1.15em;
+	flex: 0 0 auto;
+	color: #FF5B2E;
+}
+
+.hp-footer-band__social { display: inline-flex; gap: 10px; }
+
+.hp-footer-band__social a {
+	justify-content: center;
+	width: 38px;
+	height: 38px;
+	border: 1px solid #1B2A47;
+	border-radius: 10px;
+}
+
+.hp-footer-band__social a .hp-icon { color: #F5EFDF; }
+.hp-footer-band__social a:hover { border-color: #FF5B2E; }
+.hp-footer-band__social a:hover .hp-icon { color: #FF5B2E; }
+
+@media (max-width: 767px) {
+	.hp-footer-band__inner { flex-direction: column; align-items: flex-start; }
+	.hp-footer-band__contact { flex-direction: column; align-items: flex-start; }
+}

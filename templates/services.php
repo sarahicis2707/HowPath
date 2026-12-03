@@ -121,8 +121,8 @@ $hp_servicios = array(
 		<div class="hp-cta__glow hp-cta__glow--slate" aria-hidden="true"></div>
 		<div class="hp-wrap hp-cta__inner">
 			<p class="hp-pill">Siguiente paso</p>
-			<h2 class="hp-cta__title">¿No sabes <span class="hp-gradient-text">por dónde empezar?</span></h2>
-			<p class="hp-cta__text">Un diagnóstico define qué áreas necesita tu empresa y en qué orden.</p>
+			<h2 class="hp-cta__title">¿Qué área necesita <span class="hp-gradient-text">tu empresa primero?</span></h2>
+			<p class="hp-cta__text">Escríbenos y te ayudamos a definir el punto de partida.</p>
 			<div class="hp-actions hp-actions--center">
 				<a class="hp-btn hp-btn--primary hp-btn--lg" href="<?php echo esc_url( $hp_contacto ); ?>">
 					Contáctanos <?php echo howpath_icon( 'arrow-right' ); ?>

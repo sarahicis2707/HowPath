@@ -91,11 +91,6 @@ $hp_contacto = home_url( '/contact/' );
 						</svg>
 					</div>
 
-					<ol class="hp-sys__steps">
-						<li><span>Paso 01</span>Diagnóstico</li>
-						<li><span>Paso 02</span>Integración</li>
-						<li><span>Paso 03</span>Medición</li>
-					</ol>
 				</div>
 			</div>
 

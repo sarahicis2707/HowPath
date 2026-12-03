@@ -2,7 +2,7 @@
 /**
  * Plugin Name: HowPath Page
  * Description: Aplica a las páginas de HowPath los cambios de contenido guardados en GitHub (carpeta content-changes) y muestra el shortcode [howpath_home].
- * Version: 0.7.0
+ * Version: 0.8.0
  * Author: HowPath
  */
 
@@ -26,6 +26,7 @@ function howpath_page_shortcodes() {
 }
 
 require_once plugin_dir_path( __FILE__ ) . 'includes/icons.php';
+require_once plugin_dir_path( __FILE__ ) . 'includes/footer.php';
 
 /*
  * Cambios de contenido
