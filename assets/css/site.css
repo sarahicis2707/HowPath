@@ -123,3 +123,9 @@
 	.hp-footer-band__inner { flex-direction: column; align-items: flex-start; }
 	.hp-footer-band__contact { flex-direction: column; align-items: flex-start; }
 }
+
+/* El nombre del sitio se usa en los títulos de pestaña y en buscadores;
+   en el encabezado ya está el logo, así que el texto no se muestra. */
+.site-header .ast-site-title-wrap {
+	display: none !important;
+}
