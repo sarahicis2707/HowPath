@@ -39,11 +39,6 @@ $hp_servicios = home_url( '/services/' );
 					<a class="hp-btn hp-btn--ghost" href="#servicios">Explorar servicios</a>
 				</div>
 
-				<ul class="hp-hero__proof">
-					<li><?php echo howpath_icon( 'check-circle' ); ?> Metodología orientada a resultados de negocio</li>
-					<li><?php echo howpath_icon( 'check-circle' ); ?> Integración de CRM y automatización</li>
-					<li><?php echo howpath_icon( 'check-circle' ); ?> Decisiones basadas en datos</li>
-				</ul>
 			</div>
 
 			<div class="hp-hero__visual hp-hero__visual--arrow" aria-hidden="true">
@@ -90,11 +85,8 @@ $hp_servicios = home_url( '/services/' );
 					</div>
 					<h3 class="hp-card__title">Strategy</h3>
 					<p class="hp-card__kicker">Estrategia y dirección de crecimiento</p>
-					<p class="hp-card__text">Diagnosticamos tu operación digital, definimos objetivos e indicadores y trazamos la hoja de ruta para invertir solo en lo que mueve el negocio.</p>
-					<div class="hp-mini hp-mini--flow">
-						<span>Diagnóstico</span><?php echo howpath_icon( 'arrow-right' ); ?><span>KPIs</span><?php echo howpath_icon( 'arrow-right' ); ?><span class="is-accent">Roadmap</span>
-					</div>
-					<div class="hp-tags"><span>Diagnóstico</span><span>KPIs</span><span>Customer journey</span><span>Roadmap</span></div>
+					<p class="hp-card__text">Definimos qué hacer, por qué y en qué orden antes de invertir.</p>
+					<span class="hp-card__more">Ver detalle <?php echo howpath_icon( 'arrow-right' ); ?></span>
 				</a>
 
 				<a class="hp-card hp-card--link" href="<?php echo esc_url( $hp_servicios . '#stack' ); ?>">
@@ -104,11 +96,8 @@ $hp_servicios = home_url( '/services/' );
 					</div>
 					<h3 class="hp-card__title">Stack</h3>
 					<p class="hp-card__kicker">Tecnología e integración</p>
-					<p class="hp-card__text">Implementamos y conectamos CRM, automatizaciones, WhatsApp Business y medición para que ningún prospecto se pierda entre herramientas.</p>
-					<div class="hp-mini hp-mini--chips">
-						<span>CRM</span><?php echo howpath_icon( 'link' ); ?><span>Flujos</span><?php echo howpath_icon( 'link' ); ?><span>Datos</span>
-					</div>
-					<div class="hp-tags"><span>CRM</span><span>Automatización</span><span>Integraciones</span><span>Tracking</span></div>
+					<p class="hp-card__text">Conectamos CRM, automatización y medición para que ningún prospecto se pierda.</p>
+					<span class="hp-card__more">Ver detalle <?php echo howpath_icon( 'arrow-right' ); ?></span>
 				</a>
 
 				<a class="hp-card hp-card--link" href="<?php echo esc_url( $hp_servicios . '#growth' ); ?>">
@@ -118,11 +107,8 @@ $hp_servicios = home_url( '/services/' );
 					</div>
 					<h3 class="hp-card__title">Growth</h3>
 					<p class="hp-card__kicker">Captación y optimización</p>
-					<p class="hp-card__text">Ejecutamos campañas en Meta Ads y Google Ads enfocadas en prospectos calificados, y optimizamos embudos y landing pages con pruebas constantes.</p>
-					<div class="hp-mini hp-mini--split">
-						<span>Tráfico calificado</span><?php echo howpath_icon( 'arrow-right' ); ?><span class="is-accent">Oportunidades</span>
-					</div>
-					<div class="hp-tags"><span>Paid media</span><span>Funnels B2B</span><span>CRO</span><span>Pruebas A/B</span></div>
+					<p class="hp-card__text">Campañas en Meta Ads y Google Ads enfocadas en prospectos calificados.</p>
+					<span class="hp-card__more">Ver detalle <?php echo howpath_icon( 'arrow-right' ); ?></span>
 				</a>
 
 				<a class="hp-card hp-card--link" href="<?php echo esc_url( $hp_servicios . '#intelligence' ); ?>">
@@ -132,12 +118,8 @@ $hp_servicios = home_url( '/services/' );
 					</div>
 					<h3 class="hp-card__title">Intelligence</h3>
 					<p class="hp-card__kicker">Medición y datos</p>
-					<p class="hp-card__text">Centralizamos tus indicadores en tableros ejecutivos claros para saber qué funciona, dónde se desperdicia inversión y qué decisión tomar después.</p>
-					<div class="hp-mini hp-mini--bars">
-						<i style="height:10px"></i><i style="height:16px"></i><i class="is-accent" style="height:22px"></i>
-						<span>Tablero para dirección</span>
-					</div>
-					<div class="hp-tags"><span>Dashboards</span><span>Atribución</span><span>KPIs</span><span>Reportes</span></div>
+					<p class="hp-card__text">Tableros ejecutivos para saber qué funciona y dónde invertir.</p>
+					<span class="hp-card__more">Ver detalle <?php echo howpath_icon( 'arrow-right' ); ?></span>
 				</a>
 
 				<a class="hp-card hp-card--link" href="<?php echo esc_url( $hp_servicios . '#studio' ); ?>">
@@ -147,20 +129,17 @@ $hp_servicios = home_url( '/services/' );
 					</div>
 					<h3 class="hp-card__title">Studio</h3>
 					<p class="hp-card__kicker">Creatividad orientada a resultados</p>
-					<p class="hp-card__text">Creamos anuncios, videos, copies y landing pages pensados para tu público, su etapa en el embudo y el objetivo de cada campaña.</p>
-					<div class="hp-mini hp-mini--split">
-						<span>Concepto y copy</span><span class="hp-mini__badge">Orientado a conversión</span>
-					</div>
-					<div class="hp-tags"><span>Creativos</span><span>Video</span><span>Copywriting</span><span>Landing pages</span></div>
+					<p class="hp-card__text">Anuncios, video y landing pages pensados para generar acción.</p>
+					<span class="hp-card__more">Ver detalle <?php echo howpath_icon( 'arrow-right' ); ?></span>
 				</a>
 
 				<article class="hp-card hp-card--cta">
 					<span class="hp-card__bg-icon" aria-hidden="true"><?php echo howpath_icon( 'trend-up' ); ?></span>
 					<span class="hp-card__icon hp-card__icon--accent"><?php echo howpath_icon( 'arrow-up-right' ); ?></span>
-					<h3 class="hp-card__title">¿Listo para conectar tu sistema comercial?</h3>
-					<p class="hp-card__text">Revisamos tu operación digital y te mostramos dónde se están perdiendo oportunidades entre marketing, ventas y tecnología.</p>
-					<a class="hp-btn hp-btn--primary hp-btn--block" href="<?php echo esc_url( $hp_contacto ); ?>">
-						Solicitar diagnóstico <?php echo howpath_icon( 'arrow-right' ); ?>
+					<h3 class="hp-card__title">Conoce el detalle de cada área</h3>
+					<p class="hp-card__text">Qué incluye cada servicio y qué obtiene tu empresa con él.</p>
+					<a class="hp-btn hp-btn--primary hp-btn--block" href="<?php echo esc_url( $hp_servicios ); ?>">
+						Ver servicios <?php echo howpath_icon( 'arrow-right' ); ?>
 					</a>
 				</article>
 
@@ -214,63 +193,6 @@ $hp_servicios = home_url( '/services/' );
 		</div>
 	</section>
 
-	<!-- LO QUE NOS DISTINGUE -->
-	<section class="hp-section hp-section--ink" id="diferenciadores">
-		<div class="hp-wrap hp-values">
-			<div class="hp-values__copy">
-				<header class="hp-head">
-					<p class="hp-pill">Lo que nos distingue</p>
-					<h2 class="hp-head__title">Estrategia, tecnología y ejecución en un mismo equipo</h2>
-					<p class="hp-head__text">No medimos el éxito por alcance o seguidores, sino por oportunidades, cierres y rentabilidad. Somos tu socio para construir crecimiento sostenible.</p>
-				</header>
-
-				<ul class="hp-features">
-					<li>
-						<span class="hp-features__icon"><?php echo howpath_icon( 'sliders' ); ?></span>
-						<span><strong>Enfoque a la medida</strong>Adaptamos la estrategia a la madurez digital de tu empresa y a la capacidad de tu equipo comercial.</span>
-					</li>
-					<li>
-						<span class="hp-features__icon"><?php echo howpath_icon( 'cpu' ); ?></span>
-						<span><strong>Tecnología que se conecta</strong>Integramos CRM, automatización y medición para simplificar tu operación, no para complicarla.</span>
-					</li>
-					<li>
-						<span class="hp-features__icon"><?php echo howpath_icon( 'refresh' ); ?></span>
-						<span><strong>Mejora continua</strong>Medimos, analizamos y ajustamos cada mes lo que construimos.</span>
-					</li>
-				</ul>
-			</div>
-
-			<div class="hp-matrix">
-				<div class="hp-matrix__bar">
-					<span><i class="hp-matrix__dot" aria-hidden="true"></i> Indicadores que conectamos</span>
-					<span class="hp-matrix__chip">Marketing + ventas</span>
-				</div>
-				<div class="hp-matrix__grid">
-					<div class="hp-kpi">
-						<span class="hp-kpi__label">Costo por prospecto</span>
-						<span class="hp-kpi__value">CPL</span>
-						<p>Cuánto cuesta cada contacto y de qué canal viene.</p>
-					</div>
-					<div class="hp-kpi">
-						<span class="hp-kpi__label">Costo de adquisición</span>
-						<span class="hp-kpi__value is-accent">CAC</span>
-						<p>Cuánto inviertes realmente para ganar un cliente.</p>
-					</div>
-					<div class="hp-kpi">
-						<span class="hp-kpi__label">Calidad del prospecto</span>
-						<span class="hp-kpi__value">SQL</span>
-						<p>Qué contactos están listos para una conversación de venta.</p>
-					</div>
-					<div class="hp-kpi">
-						<span class="hp-kpi__label">Retorno publicitario</span>
-						<span class="hp-kpi__value">ROAS</span>
-						<p>Cuánto ingreso genera cada peso invertido en pauta.</p>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
 	<!-- CÓMO TRABAJAMOS -->
 	<section class="hp-section hp-section--card" id="como-trabajamos">
 		<div class="hp-wrap">
@@ -282,25 +204,25 @@ $hp_servicios = home_url( '/services/' );
 
 			<ol class="hp-process">
 				<li class="hp-process__item">
-					<span class="hp-process__num">01</span>
+					<span class="hp-process__num">1</span>
 					<h3>Diagnóstico y estrategia</h3>
 					<p>Entendemos tu negocio, identificamos dónde se pierde crecimiento y definimos objetivos e indicadores.</p>
 					<span class="hp-process__unit">Strategy</span>
 				</li>
 				<li class="hp-process__item">
-					<span class="hp-process__num">02</span>
+					<span class="hp-process__num">2</span>
 					<h3>Infraestructura</h3>
 					<p>Conectamos las herramientas, los datos y los procesos que sostienen el crecimiento.</p>
 					<span class="hp-process__unit">Stack</span>
 				</li>
 				<li class="hp-process__item">
-					<span class="hp-process__num">03</span>
+					<span class="hp-process__num">3</span>
 					<h3>Ejecución</h3>
 					<p>Lanzamos campañas y piezas creativas alineadas con tu proceso comercial.</p>
 					<span class="hp-process__unit">Growth + Studio</span>
 				</li>
 				<li class="hp-process__item">
-					<span class="hp-process__num">04</span>
+					<span class="hp-process__num">4</span>
 					<h3>Medición y mejora</h3>
 					<p>Medimos el impacto comercial y lo usamos para ajustar la estrategia, la tecnología y las campañas.</p>
 					<span class="hp-process__unit">Intelligence</span>
