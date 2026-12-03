@@ -43,51 +43,42 @@ $hp_contacto = home_url( '/contact/' );
 				<div class="hp-hero__glow" aria-hidden="true"></div>
 				<div class="hp-panel hp-sys">
 					<div class="hp-sys__art" aria-hidden="true">
-						<svg class="hp-sys__svg" viewBox="0 0 560 300" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+						<svg class="hp-sys__svg hp-order" viewBox="0 0 560 300" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
 							<defs>
-								<pattern id="hpSysGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+								<pattern id="hpOrderGrid" width="28" height="28" patternUnits="userSpaceOnUse">
 									<path d="M 28 0 L 0 0 0 28" fill="none" stroke="rgba(27, 46, 79, 0.55)" stroke-width="1"></path>
 								</pattern>
-								<radialGradient id="hpSysHalo" cx="50%" cy="50%" r="50%">
-									<stop offset="0%" stop-color="#FF5B2E" stop-opacity="0.35"></stop>
-									<stop offset="100%" stop-color="#FF5B2E" stop-opacity="0"></stop>
-								</radialGradient>
 							</defs>
-							<rect width="560" height="300" fill="url(#hpSysGrid)"></rect>
-							<circle cx="280" cy="150" r="120" fill="url(#hpSysHalo)"></circle>
-
-							<!-- Conexiones -->
-							<g class="hp-sys__links">
-								<path d="M 96 70 C 180 70 200 150 252 150"></path>
-								<path d="M 96 150 L 252 150"></path>
-								<path d="M 96 230 C 180 230 200 150 252 150"></path>
-								<path d="M 308 150 C 360 150 380 70 464 70"></path>
-								<path d="M 308 150 L 464 150"></path>
-								<path d="M 308 150 C 360 150 380 230 464 230"></path>
-							</g>
-							<g class="hp-sys__flow">
-								<path d="M 96 70 C 180 70 200 150 252 150"></path>
-								<path d="M 96 230 C 180 230 200 150 252 150"></path>
-								<path d="M 308 150 C 360 150 380 70 464 70"></path>
-								<path d="M 308 150 L 464 150"></path>
-							</g>
-
-							<!-- Nodos de entrada -->
-							<g class="hp-sys__node"><rect x="20" y="52" width="76" height="36" rx="9"></rect><text x="58" y="75">Pauta</text></g>
-							<g class="hp-sys__node"><rect x="20" y="132" width="76" height="36" rx="9"></rect><text x="58" y="155">Sitio web</text></g>
-							<g class="hp-sys__node"><rect x="20" y="212" width="76" height="36" rx="9"></rect><text x="58" y="235">Contenido</text></g>
-
-							<!-- Núcleo -->
-							<g class="hp-sys__core">
-								<rect x="244" y="114" width="72" height="72" rx="18"></rect>
-								<path d="M 266 132 V 168 M 294 132 V 168" class="hp-sys__h"></path>
-								<path d="M 266 152 C 274 146 286 146 294 152" class="hp-sys__h-curve"></path>
-							</g>
-
-							<!-- Nodos de salida -->
-							<g class="hp-sys__node"><rect x="464" y="52" width="76" height="36" rx="9"></rect><text x="502" y="75">CRM</text></g>
-							<g class="hp-sys__node hp-sys__node--accent"><rect x="464" y="132" width="76" height="36" rx="9"></rect><text x="502" y="155">Ventas</text></g>
-							<g class="hp-sys__node"><rect x="464" y="212" width="76" height="36" rx="9"></rect><text x="502" y="235">Analítica</text></g>
+							<rect width="560" height="300" fill="url(#hpOrderGrid)"></rect>
+							<circle class="hp-order__dot" cx="70" cy="262" r="7" style="--dx:122px;--dy:-196px;--d:0.23s"></circle>
+							<circle class="hp-order__dot" cx="130" cy="262" r="7" style="--dx:-64px;--dy:-103px;--d:0.13s"></circle>
+							<circle class="hp-order__dot" cx="130" cy="226" r="7" style="--dx:-71px;--dy:-74px;--d:0.01s"></circle>
+							<circle class="hp-order__dot" cx="190" cy="262" r="7" style="--dx:57px;--dy:-215px;--d:0.03s"></circle>
+							<circle class="hp-order__dot" cx="190" cy="226" r="7" style="--dx:52px;--dy:2px;--d:0.04s"></circle>
+							<circle class="hp-order__dot" cx="250" cy="262" r="7" style="--dx:-108px;--dy:-81px;--d:0.33s"></circle>
+							<circle class="hp-order__dot" cx="250" cy="226" r="7" style="--dx:69px;--dy:-101px;--d:0.34s"></circle>
+							<circle class="hp-order__dot" cx="250" cy="190" r="7" style="--dx:-197px;--dy:46px;--d:0.10s"></circle>
+							<circle class="hp-order__dot" cx="310" cy="262" r="7" style="--dx:-208px;--dy:-204px;--d:0.11s"></circle>
+							<circle class="hp-order__dot" cx="310" cy="226" r="7" style="--dx:128px;--dy:-153px;--d:0.20s"></circle>
+							<circle class="hp-order__dot" cx="310" cy="190" r="7" style="--dx:39px;--dy:-71px;--d:0.19s"></circle>
+							<circle class="hp-order__dot" cx="310" cy="154" r="7" style="--dx:-249px;--dy:-110px;--d:0.07s"></circle>
+							<circle class="hp-order__dot" cx="370" cy="262" r="7" style="--dx:0px;--dy:-129px;--d:0.11s"></circle>
+							<circle class="hp-order__dot" cx="370" cy="226" r="7" style="--dx:-47px;--dy:-87px;--d:0.10s"></circle>
+							<circle class="hp-order__dot" cx="370" cy="190" r="7" style="--dx:57px;--dy:8px;--d:0.09s"></circle>
+							<circle class="hp-order__dot" cx="370" cy="154" r="7" style="--dx:-53px;--dy:2px;--d:0.31s"></circle>
+							<circle class="hp-order__dot" cx="370" cy="118" r="7" style="--dx:25px;--dy:-19px;--d:0.34s"></circle>
+							<circle class="hp-order__dot" cx="430" cy="262" r="7" style="--dx:-341px;--dy:-132px;--d:0.26s"></circle>
+							<circle class="hp-order__dot" cx="430" cy="226" r="7" style="--dx:-324px;--dy:-79px;--d:0.01s"></circle>
+							<circle class="hp-order__dot" cx="430" cy="190" r="7" style="--dx:-66px;--dy:23px;--d:0.20s"></circle>
+							<circle class="hp-order__dot" cx="430" cy="154" r="7" style="--dx:38px;--dy:-49px;--d:0.24s"></circle>
+							<circle class="hp-order__dot" cx="430" cy="118" r="7" style="--dx:-103px;--dy:51px;--d:0.16s"></circle>
+							<circle class="hp-order__dot is-accent" cx="490" cy="262" r="7" style="--dx:-40px;--dy:-5px;--d:0.17s"></circle>
+							<circle class="hp-order__dot is-accent" cx="490" cy="226" r="7" style="--dx:-128px;--dy:-181px;--d:0.25s"></circle>
+							<circle class="hp-order__dot is-accent" cx="490" cy="190" r="7" style="--dx:-136px;--dy:78px;--d:0.29s"></circle>
+							<circle class="hp-order__dot is-accent" cx="490" cy="154" r="7" style="--dx:-318px;--dy:-31px;--d:0.23s"></circle>
+							<circle class="hp-order__dot is-accent" cx="490" cy="118" r="7" style="--dx:-449px;--dy:23px;--d:0.06s"></circle>
+							<circle class="hp-order__dot is-accent" cx="490" cy="82" r="7" style="--dx:-401px;--dy:-38px;--d:0.27s"></circle>
+							<path class="hp-order__trend" pathLength="1" d="M 50 238 L 515 46"></path>
 						</svg>
 					</div>
 

@@ -2216,3 +2216,52 @@ body:has(.hp-home--bleed) {
 
 .hp-home .hp-card__more .hp-icon { transition: transform .2s ease; }
 .hp-home .hp-card--link:hover .hp-card__more .hp-icon { transform: translateX(4px); }
+
+/* Acerca de: animación "del caos al orden".
+   Los puntos parten dispersos, se acomodan en columnas ascendentes y aparece la tendencia. Ciclo de 8 s. */
+.hp-home .hp-order__dot {
+	fill: #5b7699;
+	transform-box: fill-box;
+	animation: hp-order 8s ease-in-out infinite;
+	animation-delay: var(--d, 0s);
+}
+
+.hp-home .hp-order__dot.is-accent { animation-name: hp-order-accent; }
+
+.hp-home .hp-order__trend {
+	stroke: var(--hp-orange);
+	stroke-width: 3;
+	stroke-linecap: round;
+	stroke-dasharray: 1;
+	stroke-dashoffset: 1;
+	filter: drop-shadow(0 0 6px rgba(255, 91, 46, 0.45));
+	animation: hp-order-trend 8s ease-in-out infinite;
+}
+
+@keyframes hp-order {
+	0%, 12% { transform: translate(var(--dx), var(--dy)); opacity: 0; fill: #5b7699; }
+	16% { opacity: 1; }
+	55% { transform: translate(0, 0); fill: #5b7699; }
+	62%, 86% { transform: translate(0, 0); opacity: 1; fill: #F5EFDF; }
+	96%, 100% { transform: translate(0, 0); opacity: 0; fill: #F5EFDF; }
+}
+
+@keyframes hp-order-accent {
+	0%, 12% { transform: translate(var(--dx), var(--dy)); opacity: 0; fill: #5b7699; }
+	16% { opacity: 1; }
+	55% { transform: translate(0, 0); fill: #5b7699; }
+	62%, 86% { transform: translate(0, 0); opacity: 1; fill: #FF5B2E; }
+	96%, 100% { transform: translate(0, 0); opacity: 0; fill: #FF5B2E; }
+}
+
+@keyframes hp-order-trend {
+	0%, 60% { stroke-dashoffset: 1; opacity: 1; }
+	76%, 86% { stroke-dashoffset: 0; opacity: 1; }
+	96%, 100% { stroke-dashoffset: 0; opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.hp-home .hp-order__dot { animation: none; fill: #F5EFDF; }
+	.hp-home .hp-order__dot.is-accent { fill: #FF5B2E; }
+	.hp-home .hp-order__trend { animation: none; stroke-dashoffset: 0; }
+}
