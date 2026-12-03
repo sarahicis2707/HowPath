@@ -129,3 +129,9 @@
 .site-header .ast-site-title-wrap {
 	display: none !important;
 }
+
+/* La página actual en el menú del pie se veía del mismo color que el fondo */
+.site-footer #astra-footer-menu .current-menu-item > a,
+.site-footer #astra-footer-menu .current-menu-item > a:hover {
+	color: #FF5B2E !important;
+}
