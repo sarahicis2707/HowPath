@@ -1,0 +1,6 @@
+{
+  "page_id": 28,
+  "description": "Publica el nuevo diseño de Contacto: la página 28 pasa a mostrar el shortcode [howpath_contact], sin oficinas, correos ni teléfonos ficticios. La versión anterior queda en las revisiones de WordPress.",
+  "expect_modified": "2026-11-10 18:54:07",
+  "set_content": "<!-- wp:shortcode -->\n[howpath_contact]\n<!-- /wp:shortcode -->"
+}
