@@ -27,6 +27,12 @@ function howpath_icon( $name ) {
 		'split'          => '<path d="M12 21v-8"/><path d="M12 13 5 6"/><path d="m12 13 7-7"/><path d="M5 10V6h4"/><path d="M19 10V6h-4"/>',
 		'sliders'        => '<path d="M4 6h10"/><path d="M18 6h2"/><circle cx="16" cy="6" r="2"/><path d="M4 12h2"/><path d="M10 12h10"/><circle cx="8" cy="12" r="2"/><path d="M4 18h12"/><path d="M20 18h0"/><circle cx="18" cy="18" r="2"/>',
 		'cpu'            => '<rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',
+		'mail'           => '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/>',
+		'phone'          => '<path d="M5 3h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 7.1 7.1l1.4-2.3L21 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/>',
+		'chat'           => '<path d="M4 20l1.3-3.9A8.5 8.5 0 1 1 8 19.1z"/><path d="M9 10.5c.5 2 2 3.5 4.5 4.5l1.2-1.2 1.8.8-.4 1.6c-3.6.3-7.4-3.5-7.1-7.1l1.6-.4.8 1.8z"/>',
+		'facebook'       => '<path d="M14 21v-7.5h2.6l.4-3H14V8.6c0-.9.3-1.6 1.6-1.6H17.1V4.3A20 20 0 0 0 14.9 4.2c-2.2 0-3.7 1.3-3.7 3.8v2.5H8.7v3H11.2V21"/>',
+		'instagram'      => '<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/>',
+		'chevron-down'   => '<path d="m6 9 6 6 6-6"/>',
 		'refresh'        => '<path d="M20 11a8 8 0 0 0-14.3-4.9L4 8"/><path d="M4 3v5h5"/><path d="M4 13a8 8 0 0 0 14.3 4.9L20 16"/><path d="M20 21v-5h-5"/>',
 	);
 

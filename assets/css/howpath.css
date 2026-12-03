@@ -1955,3 +1955,231 @@ body:has(.hp-home--bleed) {
 	.hp-home .hp-svc { padding: 22px 18px; border-radius: 18px; }
 	.hp-home .hp-svc__details { padding: 18px 16px; }
 }
+
+/* =========================================================
+   CONTACTO  [howpath_contact]
+   ========================================================= */
+
+.hp-contact__hero { padding-block: clamp(64px, 7vw, 110px); }
+
+.hp-contact .hp-hero__title {
+	max-width: 960px;
+	margin-inline: auto;
+	font-size: clamp(36px, 4.2vw, 72px);
+	line-height: 1.08;
+}
+
+.hp-contact .hp-hero__lead { margin-inline: auto; }
+
+.hp-home .hp-contact__layout {
+	display: grid;
+	grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
+	gap: clamp(24px, 3vw, 48px);
+	align-items: start;
+}
+
+.hp-home .hp-contact__form,
+.hp-home .hp-contact__info {
+	padding: clamp(24px, 3vw, 44px);
+	border: 1px solid var(--hp-border);
+	border-radius: 22px;
+	background: var(--hp-surface);
+	box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.7);
+}
+
+.hp-home .hp-contact__info {
+	position: sticky;
+	top: 110px;
+	display: grid;
+	gap: 24px;
+}
+
+.hp-home .hp-contact__title {
+	font-size: clamp(26px, 2.2vw, 34px);
+	line-height: 1.15;
+}
+
+.hp-home .hp-contact__text {
+	margin-top: 10px;
+	color: var(--hp-text);
+	font-size: 16px;
+}
+
+.hp-home .hp-contact__form-body { margin-top: 28px; }
+
+.hp-home .hp-contact__list {
+	display: grid;
+	gap: 14px;
+}
+
+.hp-home .hp-contact__list li {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	padding: 14px 16px;
+	border: 1px solid var(--hp-border);
+	border-radius: 14px;
+	background: var(--hp-card);
+}
+
+.hp-home .hp-contact__icon {
+	display: grid;
+	flex: 0 0 auto;
+	place-items: center;
+	width: 42px;
+	height: 42px;
+	border: 1px solid rgba(255, 91, 46, 0.35);
+	border-radius: 12px;
+	background: rgba(255, 91, 46, 0.1);
+	color: var(--hp-orange);
+	font-size: 19px;
+}
+
+.hp-home .hp-contact__label {
+	display: block;
+	margin-bottom: 2px;
+	color: var(--hp-muted);
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+}
+
+.hp-home .hp-contact__list a {
+	color: var(--hp-cream);
+	font-size: 15px;
+	font-weight: 600;
+	word-break: break-word;
+}
+
+.hp-home .hp-contact__list a:hover { color: var(--hp-orange); }
+
+.hp-home .hp-contact__info .hp-btn { text-transform: none; letter-spacing: 0; font-size: 15px; }
+.hp-home .hp-contact__info .hp-btn .hp-icon { font-size: 18px; }
+
+.hp-home .hp-contact__social {
+	padding-top: 20px;
+	border-top: 1px solid var(--hp-border);
+}
+
+.hp-home .hp-contact__social-links {
+	display: flex;
+	gap: 10px;
+	margin-top: 10px;
+}
+
+.hp-home .hp-contact__social-links a {
+	display: grid;
+	place-items: center;
+	width: 44px;
+	height: 44px;
+	border: 1px solid var(--hp-border);
+	border-radius: 12px;
+	background: var(--hp-card);
+	color: var(--hp-cream);
+	font-size: 20px;
+	transition: border-color .2s ease, color .2s ease;
+}
+
+.hp-home .hp-contact__social-links a:hover,
+.hp-home .hp-contact__social-links a:focus-visible {
+	border-color: var(--hp-orange);
+	color: var(--hp-orange);
+}
+
+/* Formulario de SureForms con los colores de la marca */
+.hp-home .hp-contact__form-body .srfm-form-container {
+	--srfm-color-scheme-primary: #FF5B2E;
+	--srfm-color-scheme-text-on-primary: #FFFFFF;
+	--srfm-color-scheme-text: #F5EFDF;
+	--srfm-color-input-label: #F5EFDF;
+	--srfm-color-input-description: #94A3B8;
+	--srfm-color-input-placeholder: #7d8aa0;
+	--srfm-color-input-text: #F5EFDF;
+	--srfm-color-input-prefix: #94A3B8;
+	--srfm-color-input-background: #0D1322;
+	--srfm-color-input-background-hover: #111a2c;
+	--srfm-color-input-border: #1B2A47;
+	--srfm-color-input-border-hover: rgba(255, 91, 46, 0.65);
+	--srfm-color-input-border-focus-glow: rgba(255, 91, 46, 0.18);
+	--srfm-color-input-selected: rgba(255, 91, 46, 0.1);
+	--srfm-btn-color-hover: #E64619;
+	--srfm-btn-color-disabled: rgba(255, 91, 46, 0.25);
+	background: transparent !important;
+	padding: 0 !important;
+	font-family: var(--hp-body);
+}
+
+.hp-home .hp-contact__form-body .srfm-form-container input,
+.hp-home .hp-contact__form-body .srfm-form-container textarea {
+	border-radius: 12px !important;
+	font-family: var(--hp-body) !important;
+}
+
+.hp-home .hp-contact__form-body .srfm-submit-button,
+.hp-home .hp-contact__form-body .srfm-button {
+	border-radius: 12px !important;
+	font-family: var(--hp-body) !important;
+	font-weight: 700 !important;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+
+/* Preguntas frecuentes */
+.hp-home .hp-faq__list {
+	display: grid;
+	gap: 12px;
+	max-width: 900px;
+	margin-inline: auto;
+}
+
+.hp-home .hp-faq__item {
+	border: 1px solid var(--hp-border);
+	border-radius: 16px;
+	background: var(--hp-surface);
+	transition: border-color .2s ease;
+}
+
+.hp-home .hp-faq__item[open] { border-color: rgba(255, 91, 46, 0.5); }
+
+.hp-home .hp-faq__item summary {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 20px 24px;
+	color: var(--hp-cream);
+	font-family: var(--hp-display);
+	font-size: clamp(16px, 1.3vw, 19px);
+	font-weight: 600;
+	list-style: none;
+	cursor: pointer;
+}
+
+.hp-home .hp-faq__item summary::-webkit-details-marker { display: none; }
+
+.hp-home .hp-faq__item summary .hp-icon {
+	color: var(--hp-orange);
+	font-size: 20px;
+	transition: transform .2s ease;
+}
+
+.hp-home .hp-faq__item[open] summary .hp-icon { transform: rotate(180deg); }
+
+.hp-home .hp-faq__item summary:focus-visible {
+	outline: 3px solid var(--hp-orange);
+	outline-offset: 2px;
+	border-radius: 16px;
+}
+
+.hp-home .hp-faq__item p {
+	padding: 0 24px 22px;
+	color: var(--hp-text);
+	font-size: 15px;
+	line-height: 1.65;
+}
+
+@media (max-width: 1000px) {
+	.hp-home .hp-contact__layout { grid-template-columns: minmax(0, 1fr); }
+	.hp-home .hp-contact__info { position: static; }
+}
