@@ -1,6 +1,6 @@
 <?php
 /**
- * Página "Contacto" de HowPath.
+ * Página "Contacto" de Howpath.
  * Se muestra con el shortcode [howpath_contact]. El formulario es el de SureForms (ID 309).
  */
 
@@ -33,10 +33,10 @@ $hp_faqs = array(
 				Conecta con nosotros
 			</p>
 			<h1 class="hp-hero__title">
-				Cuéntanos qué quieres <span class="hp-gradient-text">lograr</span>
+				Encontremos juntos <span class="hp-gradient-text">el camino</span>
 			</h1>
 			<p class="hp-hero__lead">
-				Déjanos tus datos y estaremos en contacto para hablar de tu proyecto y necesidades específicas.
+				Cuéntanos en qué punto estás y qué quieres lograr. Empezamos por escucharte.
 			</p>
 		</div>
 	</section>
@@ -46,8 +46,6 @@ $hp_faqs = array(
 		<div class="hp-wrap hp-contact__layout">
 
 			<div class="hp-contact__form">
-				<h2 class="hp-contact__title">Cuéntanos sobre tu proyecto</h2>
-				<p class="hp-contact__text">Completa el formulario y nuestro equipo se pondrá en contacto contigo a la brevedad.</p>
 				<div class="hp-contact__form-body">
 					<?php echo do_shortcode( "[sureforms id='309']" ); ?>
 				</div>
@@ -74,14 +72,14 @@ $hp_faqs = array(
 				</ul>
 
 				<a class="hp-btn hp-btn--primary hp-btn--block" href="<?php echo esc_url( $hp_whatsapp ); ?>" target="_blank" rel="noopener noreferrer">
-					<?php echo howpath_icon( 'chat' ); ?> Escríbenos por WhatsApp
+					<?php echo howpath_icon( 'chat' ); ?> Escribir por WhatsApp
 				</a>
 
 				<div class="hp-contact__social">
 					<span class="hp-contact__label">Síguenos</span>
 					<div class="hp-contact__social-links">
-						<a href="<?php echo esc_url( $hp_facebook ); ?>" target="_blank" rel="noopener noreferrer" aria-label="HowPath en Facebook"><?php echo howpath_icon( 'facebook' ); ?></a>
-						<a href="<?php echo esc_url( $hp_instagram ); ?>" target="_blank" rel="noopener noreferrer" aria-label="HowPath en Instagram"><?php echo howpath_icon( 'instagram' ); ?></a>
+						<a href="<?php echo esc_url( $hp_facebook ); ?>" target="_blank" rel="noopener noreferrer" aria-label="Howpath en Facebook"><?php echo howpath_icon( 'facebook' ); ?></a>
+						<a href="<?php echo esc_url( $hp_instagram ); ?>" target="_blank" rel="noopener noreferrer" aria-label="Howpath en Instagram"><?php echo howpath_icon( 'instagram' ); ?></a>
 					</div>
 				</div>
 			</aside>

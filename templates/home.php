@@ -1,6 +1,6 @@
 <?php
 /**
- * Página de inicio de HowPath.
+ * Página de inicio de Howpath.
  * Se muestra con el shortcode [howpath_home]. El encabezado y el pie de página son los de Astra.
  */
 
@@ -21,24 +21,23 @@ $hp_servicios = home_url( '/services/' );
 			<div class="hp-hero__copy">
 				<p class="hp-pill hp-pill--dark">
 					<span class="hp-pill__dot" aria-hidden="true"></span>
-					Sistemas de crecimiento B2B
+					We find the how. We build the path.
 				</p>
 
 				<h1 class="hp-hero__title">
-					Impulsa tu <span class="hp-gradient-text">crecimiento digital</span>
+					Tu aliado para <span class="hp-gradient-text">evolucionar en MarTech</span>
 				</h1>
 
 				<p class="hp-hero__lead">
-					Diseñamos y ejecutamos sistemas que conectan estrategia, tecnología, marketing y datos para convertir los retos de tu empresa en resultados medibles.
+					Conocemos tu negocio a fondo y te ayudamos a conocer realmente a tus clientes. Unimos estrategia, tecnología, datos y creatividad para crear mejores experiencias.
 				</p>
 
 				<div class="hp-actions">
 					<a class="hp-btn hp-btn--primary" href="<?php echo esc_url( $hp_contacto ); ?>">
-						Contáctanos <?php echo howpath_icon( 'arrow-right' ); ?>
+						Conversemos <?php echo howpath_icon( 'arrow-right' ); ?>
 					</a>
-					<a class="hp-btn hp-btn--ghost" href="#servicios">Explorar servicios</a>
+					<a class="hp-btn hp-btn--ghost" href="<?php echo esc_url( $hp_servicios ); ?>">Ver servicios</a>
 				</div>
-
 			</div>
 
 			<div class="hp-hero__visual hp-hero__visual--arrow" aria-hidden="true">
@@ -67,129 +66,14 @@ $hp_servicios = home_url( '/services/' );
 		</div>
 	</section>
 
-	<!-- SERVICIOS -->
-	<section class="hp-section hp-section--ink" id="servicios">
+	<!-- QUÉ HACEMOS -->
+	<section class="hp-section hp-section--ink hp-what">
 		<div class="hp-wrap">
 			<header class="hp-head hp-head--center">
-				<p class="hp-pill">Nuestros servicios</p>
-				<h2 class="hp-head__title">Un sistema conectado para escalar</h2>
-				<p class="hp-head__text">Conectamos marketing, ventas y tecnología a través de cinco áreas que trabajan como un solo sistema de crecimiento.</p>
+				<p class="hp-pill">Qué hacemos</p>
+				<h2 class="hp-head__title">De la estrategia a la puesta en marcha</h2>
+				<p class="hp-head__text">Te acompañamos en todo el camino: definimos la estrategia, organizamos el plan, implementamos la tecnología y medimos lo que funciona. Partimos de lo que ya tienes y de lo que tu negocio necesita.</p>
 			</header>
-
-			<div class="hp-services">
-
-				<a class="hp-card hp-card--link" href="<?php echo esc_url( $hp_servicios . '#strategy' ); ?>">
-					<div class="hp-card__top">
-						<span class="hp-card__num">1</span>
-						<span class="hp-card__icon"><?php echo howpath_icon( 'route' ); ?></span>
-					</div>
-					<h3 class="hp-card__title">Strategy</h3>
-					<p class="hp-card__kicker">Estrategia y dirección de crecimiento</p>
-					<p class="hp-card__text">Definimos qué hacer, por qué y en qué orden antes de invertir.</p>
-					<span class="hp-card__more">Ver detalle <?php echo howpath_icon( 'arrow-right' ); ?></span>
-				</a>
-
-				<a class="hp-card hp-card--link" href="<?php echo esc_url( $hp_servicios . '#stack' ); ?>">
-					<div class="hp-card__top">
-						<span class="hp-card__num">2</span>
-						<span class="hp-card__icon"><?php echo howpath_icon( 'layers' ); ?></span>
-					</div>
-					<h3 class="hp-card__title">Stack</h3>
-					<p class="hp-card__kicker">Tecnología e integración</p>
-					<p class="hp-card__text">Conectamos CRM, automatización y medición para que ningún prospecto se pierda.</p>
-					<span class="hp-card__more">Ver detalle <?php echo howpath_icon( 'arrow-right' ); ?></span>
-				</a>
-
-				<a class="hp-card hp-card--link" href="<?php echo esc_url( $hp_servicios . '#growth' ); ?>">
-					<div class="hp-card__top">
-						<span class="hp-card__num">3</span>
-						<span class="hp-card__icon"><?php echo howpath_icon( 'chart-line' ); ?></span>
-					</div>
-					<h3 class="hp-card__title">Growth</h3>
-					<p class="hp-card__kicker">Captación y optimización</p>
-					<p class="hp-card__text">Campañas en Meta Ads y Google Ads enfocadas en prospectos calificados.</p>
-					<span class="hp-card__more">Ver detalle <?php echo howpath_icon( 'arrow-right' ); ?></span>
-				</a>
-
-				<a class="hp-card hp-card--link" href="<?php echo esc_url( $hp_servicios . '#intelligence' ); ?>">
-					<div class="hp-card__top">
-						<span class="hp-card__num">4</span>
-						<span class="hp-card__icon"><?php echo howpath_icon( 'pie' ); ?></span>
-					</div>
-					<h3 class="hp-card__title">Intelligence</h3>
-					<p class="hp-card__kicker">Medición y datos</p>
-					<p class="hp-card__text">Tableros ejecutivos para saber qué funciona y dónde invertir.</p>
-					<span class="hp-card__more">Ver detalle <?php echo howpath_icon( 'arrow-right' ); ?></span>
-				</a>
-
-				<a class="hp-card hp-card--link" href="<?php echo esc_url( $hp_servicios . '#studio' ); ?>">
-					<div class="hp-card__top">
-						<span class="hp-card__num">5</span>
-						<span class="hp-card__icon"><?php echo howpath_icon( 'sparkles' ); ?></span>
-					</div>
-					<h3 class="hp-card__title">Studio</h3>
-					<p class="hp-card__kicker">Creatividad orientada a resultados</p>
-					<p class="hp-card__text">Anuncios, video y landing pages pensados para generar acción.</p>
-					<span class="hp-card__more">Ver detalle <?php echo howpath_icon( 'arrow-right' ); ?></span>
-				</a>
-
-				<article class="hp-card hp-card--cta">
-					<span class="hp-card__bg-icon" aria-hidden="true"><?php echo howpath_icon( 'trend-up' ); ?></span>
-					<span class="hp-card__icon hp-card__icon--accent"><?php echo howpath_icon( 'arrow-up-right' ); ?></span>
-					<h3 class="hp-card__title">Conoce el detalle de cada área</h3>
-					<p class="hp-card__text">Qué incluye cada servicio y qué obtiene tu empresa con él.</p>
-					<a class="hp-btn hp-btn--primary hp-btn--block" href="<?php echo esc_url( $hp_servicios ); ?>">
-						Ver servicios <?php echo howpath_icon( 'arrow-right' ); ?>
-					</a>
-				</article>
-
-			</div>
-		</div>
-	</section>
-
-	<!-- PROSPECTOS -->
-	<section class="hp-section hp-section--card" id="metodologia">
-		<div class="hp-wrap">
-			<div class="hp-box">
-				<div class="hp-box__glow" aria-hidden="true"></div>
-
-				<header class="hp-head">
-					<p class="hp-pill">Trazabilidad completa</p>
-					<h2 class="hp-head__title">¿Qué pasa con los prospectos que generan tus campañas?</h2>
-					<p class="hp-head__text">Conectamos tus campañas con el seguimiento de ventas para que tu equipo sepa de dónde llegó cada oportunidad, quién la atendió y qué resultado generó.</p>
-				</header>
-
-				<div class="hp-steps">
-					<div class="hp-steps__line" aria-hidden="true"></div>
-
-					<div class="hp-step">
-						<span class="hp-step__num">1</span>
-						<h3 class="hp-step__title">Captación</h3>
-						<p class="hp-step__text">Un prospecto ve tu anuncio o contenido y solicita información o una reunión.</p>
-						<p class="hp-step__tech"><?php echo howpath_icon( 'tag' ); ?> UTM y eventos de conversión</p>
-					</div>
-
-					<div class="hp-step hp-step--featured">
-						<span class="hp-step__badge">Automatizado</span>
-						<span class="hp-step__num hp-step__num--accent">2</span>
-						<h3 class="hp-step__title">Seguimiento</h3>
-						<p class="hp-step__text">La solicitud entra al CRM al instante, se asigna al asesor indicado y activa los mensajes de seguimiento.</p>
-						<p class="hp-step__tech"><?php echo howpath_icon( 'split' ); ?> Asignación de prospectos y WhatsApp</p>
-					</div>
-
-					<div class="hp-step">
-						<span class="hp-step__num hp-step__num--slate">3</span>
-						<h3 class="hp-step__title">Medición y cierre</h3>
-						<p class="hp-step__text">Cuando se cierra la venta, esa información regresa a las campañas para atraer prospectos con el mismo perfil.</p>
-						<p class="hp-step__tech"><?php echo howpath_icon( 'chart-bar' ); ?> Atribución de ingresos</p>
-					</div>
-				</div>
-
-				<div class="hp-box__foot">
-					<p><?php echo howpath_icon( 'check-circle' ); ?> Menos prospectos perdidos por falta de seguimiento.</p>
-					<a class="hp-link" href="<?php echo esc_url( $hp_contacto ); ?>">Conectar tu embudo comercial <?php echo howpath_icon( 'arrow-right' ); ?></a>
-				</div>
-			</div>
 		</div>
 	</section>
 
@@ -198,36 +82,105 @@ $hp_servicios = home_url( '/services/' );
 		<div class="hp-wrap">
 			<header class="hp-head hp-head--center">
 				<p class="hp-pill">Cómo trabajamos</p>
-				<h2 class="hp-head__title">Pensamos, construimos y ejecutamos</h2>
-				<p class="hp-head__text">Cada proyecto avanza por cuatro etapas conectadas. El punto de partida depende de la situación y la madurez digital de tu empresa.</p>
+				<h2 class="hp-head__title">Primero entendemos. Después construimos.</h2>
 			</header>
 
-			<ol class="hp-process">
+			<ol class="hp-process hp-cycle">
 				<li class="hp-process__item">
 					<span class="hp-process__num">1</span>
-					<h3>Diagnóstico y estrategia</h3>
-					<p>Entendemos tu negocio, identificamos dónde se pierde crecimiento y definimos objetivos e indicadores.</p>
-					<span class="hp-process__unit">Strategy</span>
+					<h3>Conocemos</h3>
+					<p>Tu negocio, tu equipo, tu tecnología y a tus clientes.</p>
 				</li>
+
 				<li class="hp-process__item">
 					<span class="hp-process__num">2</span>
-					<h3>Infraestructura</h3>
-					<p>Conectamos las herramientas, los datos y los procesos que sostienen el crecimiento.</p>
-					<span class="hp-process__unit">Stack</span>
+					<h3>Definimos</h3>
+					<p>La estrategia, las prioridades y el plan.</p>
 				</li>
+
 				<li class="hp-process__item">
 					<span class="hp-process__num">3</span>
-					<h3>Ejecución</h3>
-					<p>Lanzamos campañas y piezas creativas alineadas con tu proceso comercial.</p>
-					<span class="hp-process__unit">Growth + Studio</span>
+					<h3>Construimos</h3>
+					<p>Conectamos plataformas, datos, contenido e IA, y los ponemos en marcha.</p>
 				</li>
+
 				<li class="hp-process__item">
 					<span class="hp-process__num">4</span>
-					<h3>Medición y mejora</h3>
-					<p>Medimos el impacto comercial y lo usamos para ajustar la estrategia, la tecnología y las campañas.</p>
-					<span class="hp-process__unit">Intelligence</span>
+					<h3>Evolucionamos</h3>
+					<p>Medimos, aprendemos y mejoramos contigo.</p>
 				</li>
 			</ol>
+
+			<div class="hp-cycle__return" aria-hidden="true">
+				<svg viewBox="0 0 1000 60" preserveAspectRatio="none" focusable="false">
+					<path d="M 880 4 V 30 Q 880 48 862 48 H 138 Q 120 48 120 30 V 10"></path>
+					<path class="hp-cycle__head" d="M 112 18 L 120 6 L 128 18"></path>
+				</svg>
+				<span>Lo que medimos regresa a la estrategia</span>
+			</div>
+		</div>
+	</section>
+
+	<!-- SERVICIOS -->
+	<section class="hp-section hp-section--ink" id="servicios">
+		<div class="hp-wrap">
+			<header class="hp-head hp-head--center">
+				<p class="hp-pill">Servicios</p>
+				<h2 class="hp-head__title">Cinco capacidades. Un solo sistema.</h2>
+				<p class="hp-head__text">Puedes empezar por una. Juntas se potencian: lo que aprendemos en cada una mejora a las demás.</p>
+			</header>
+
+			<div class="hp-services hp-services--five">
+				<a class="hp-card hp-card--link" href="<?php echo esc_url( $hp_servicios . '#strategy' ); ?>">
+					<div class="hp-card__top">
+						<span class="hp-card__num">1</span>
+						<span class="hp-card__icon"><?php echo howpath_icon( 'route' ); ?></span>
+					</div>
+					<h3 class="hp-card__title">Strategy</h3>
+					<p class="hp-card__text">Una dirección clara para tu negocio, tu equipo y tu tecnología.</p>
+					<span class="hp-card__more">Conocer más <?php echo howpath_icon( 'arrow-right' ); ?></span>
+				</a>
+
+				<a class="hp-card hp-card--link" href="<?php echo esc_url( $hp_servicios . '#stack' ); ?>">
+					<div class="hp-card__top">
+						<span class="hp-card__num">2</span>
+						<span class="hp-card__icon"><?php echo howpath_icon( 'layers' ); ?></span>
+					</div>
+					<h3 class="hp-card__title">Stack</h3>
+					<p class="hp-card__text">La tecnología y los datos conectados para aprovechar toda su capacidad.</p>
+					<span class="hp-card__more">Conocer más <?php echo howpath_icon( 'arrow-right' ); ?></span>
+				</a>
+
+				<a class="hp-card hp-card--link" href="<?php echo esc_url( $hp_servicios . '#growth' ); ?>">
+					<div class="hp-card__top">
+						<span class="hp-card__num">3</span>
+						<span class="hp-card__icon"><?php echo howpath_icon( 'chart-line' ); ?></span>
+					</div>
+					<h3 class="hp-card__title">Growth</h3>
+					<p class="hp-card__text">Campañas y relaciones que acompañan a tus clientes en cada etapa.</p>
+					<span class="hp-card__more">Conocer más <?php echo howpath_icon( 'arrow-right' ); ?></span>
+				</a>
+
+				<a class="hp-card hp-card--link" href="<?php echo esc_url( $hp_servicios . '#intelligence' ); ?>">
+					<div class="hp-card__top">
+						<span class="hp-card__num">4</span>
+						<span class="hp-card__icon"><?php echo howpath_icon( 'pie' ); ?></span>
+					</div>
+					<h3 class="hp-card__title">Intelligence</h3>
+					<p class="hp-card__text">Datos que te ayudan a conocer a tus clientes y a decidir mejor.</p>
+					<span class="hp-card__more">Conocer más <?php echo howpath_icon( 'arrow-right' ); ?></span>
+				</a>
+
+				<a class="hp-card hp-card--link" href="<?php echo esc_url( $hp_servicios . '#studio' ); ?>">
+					<div class="hp-card__top">
+						<span class="hp-card__num">5</span>
+						<span class="hp-card__icon"><?php echo howpath_icon( 'sparkles' ); ?></span>
+					</div>
+					<h3 class="hp-card__title">Studio</h3>
+					<p class="hp-card__text">Identidad, contenido y diseño para cada punto de contacto digital.</p>
+					<span class="hp-card__more">Conocer más <?php echo howpath_icon( 'arrow-right' ); ?></span>
+				</a>
+			</div>
 		</div>
 	</section>
 
@@ -236,17 +189,13 @@ $hp_servicios = home_url( '/services/' );
 		<div class="hp-cta__glow hp-cta__glow--orange" aria-hidden="true"></div>
 		<div class="hp-cta__glow hp-cta__glow--slate" aria-hidden="true"></div>
 		<div class="hp-wrap hp-cta__inner">
-			<p class="hp-pill">Encontramos el cómo. Construimos el camino.</p>
-			<h2 class="hp-cta__title">
-				Conversemos sobre tu<br>
-				<span class="hp-gradient-text">próximo proyecto digital</span>
-			</h2>
-			<p class="hp-cta__text">Ayudamos a empresas medianas y grandes en México a convertir su marketing digital en un sistema de crecimiento medible.</p>
+			<p class="hp-pill">Siguiente paso</p>
+			<h2 class="hp-cta__title">¿En qué punto está <span class="hp-gradient-text">tu empresa?</span></h2>
+			<p class="hp-cta__text">Cuéntanos qué quieres lograr y encontremos juntos el camino.</p>
 			<div class="hp-actions hp-actions--center">
 				<a class="hp-btn hp-btn--primary hp-btn--lg" href="<?php echo esc_url( $hp_contacto ); ?>">
-					Contáctanos <?php echo howpath_icon( 'arrow-right' ); ?>
+					Conversemos <?php echo howpath_icon( 'arrow-right' ); ?>
 				</a>
-				<a class="hp-btn hp-btn--ghost hp-btn--lg" href="#servicios">Ver servicios</a>
 			</div>
 		</div>
 	</section>

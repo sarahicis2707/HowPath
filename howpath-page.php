@@ -3,7 +3,7 @@
  * Plugin Name: HowPath Page
  * Description: Aplica a las páginas de HowPath los cambios de contenido guardados en GitHub (carpeta content-changes) y muestra el shortcode [howpath_home].
  * Version: 0.8.0
- * Author: HowPath
+ * Author: Howpath
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -199,7 +199,7 @@ function howpath_content_changes_notice() {
 		}
 		if ( isset( $entry['status'] ) && 'error' === $entry['status'] ) {
 			printf(
-				'<div class="notice notice-error"><p><strong>HowPath:</strong> el cambio <code>%s</code> no se aplicó. %s</p></div>',
+				'<div class="notice notice-error"><p><strong>Howpath:</strong> el cambio <code>%s</code> no se aplicó. %s</p></div>',
 				esc_html( $id ),
 				esc_html( $entry['message'] )
 			);

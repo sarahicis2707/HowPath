@@ -1,6 +1,6 @@
 <?php
 /**
- * Página "Acerca de" de HowPath.
+ * Página "Acerca de" de Howpath.
  * Se muestra con el shortcode [howpath_about]. Usa los mismos estilos base que el inicio.
  */
 
@@ -20,7 +20,7 @@ $hp_contacto = home_url( '/contact/' );
 			<div class="hp-hero__copy">
 				<p class="hp-pill hp-pill--dark">
 					<span class="hp-pill__dot" aria-hidden="true"></span>
-					Acerca de HowPath
+					Acerca de Howpath
 				</p>
 
 				<h1 class="hp-hero__title">

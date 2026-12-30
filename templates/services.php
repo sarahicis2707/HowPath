@@ -1,6 +1,6 @@
 <?php
 /**
- * Página "Servicios" de HowPath.
+ * Página "Servicios" de Howpath.
  * Se muestra con el shortcode [howpath_services]. Usa los mismos estilos base que el inicio.
  */
 
@@ -12,52 +12,37 @@ $hp_contacto = home_url( '/contact/' );
 
 $hp_servicios = array(
 	array(
-		'id'       => 'strategy',
-		'name'     => 'Strategy',
-		'kicker'   => 'Estrategia y dirección de crecimiento',
-		'problem'  => 'Inversión sin rumbo claro ni prioridades.',
-		'text'     => 'Analizamos tu operación digital y definimos qué hacer, por qué y en qué orden, antes de invertir.',
-		'includes' => array( 'Diagnóstico y auditoría de canales', 'Objetivos comerciales y KPIs', 'Perfil de cliente ideal y customer journey', 'Roadmap de implementación' ),
-		'outcome'  => 'Un plan de crecimiento con prioridades claras.',
+		'id'   => 'strategy',
+		'name' => 'Strategy',
+		'text' => 'Conocemos tu negocio y a tus clientes para construir una estrategia a tu medida. La convertimos en un plan que tu organización puede ejecutar y medir.',
+		'tags' => array( 'Diagnóstico', 'Customer journey', 'Estrategia MarTech', 'Organización', 'Roadmap' ),
 	),
 	array(
-		'id'       => 'stack',
-		'name'     => 'Stack',
-		'kicker'   => 'Tecnología e integración',
-		'problem'  => 'Herramientas desconectadas y procesos manuales.',
-		'text'     => 'Implementamos y conectamos CRM, automatizaciones y medición para que la información fluya sin trabajo manual.',
-		'includes' => array( 'Implementación y configuración de CRM', 'Integración de pauta, sitio web y WhatsApp Business', 'Automatización del seguimiento de prospectos', 'Píxeles, eventos de conversión y tracking' ),
-		'outcome'  => 'Una infraestructura conectada que sostiene el crecimiento.',
+		'id'   => 'stack',
+		'name' => 'Stack',
+		'text' => 'Implementamos y conectamos las soluciones que tu estrategia necesita, desde plataformas de engagement hasta arquitectura de datos, nube e inteligencia artificial. Empezamos por aprovechar lo que ya tienes.',
+		'tags' => array( 'Engagement digital', 'CRM', 'CDP', 'Datos y nube', 'Integraciones', 'IA' ),
 	),
 	array(
-		'id'       => 'growth',
-		'name'     => 'Growth',
-		'kicker'   => 'Captación y optimización',
-		'problem'  => 'Campañas que generan volumen, pero no ventas.',
-		'text'     => 'Ejecutamos campañas en Meta Ads y Google Ads enfocadas en prospectos calificados, no solo en clics.',
-		'includes' => array( 'Estrategia y gestión de paid media', 'Embudos y landing pages optimizados', 'Remarketing y pruebas A/B', 'Evaluación de la calidad de los prospectos' ),
-		'outcome'  => 'Oportunidades comerciales medidas por calidad y costo.',
+		'id'   => 'growth',
+		'name' => 'Growth',
+		'text' => 'Ponemos la estrategia en marcha en medios y canales propios. Acompañamos la relación con tus clientes desde el primer contacto hasta la lealtad.',
+		'tags' => array( 'Paid media', 'Funnels', 'Automatización', 'Retención', 'Experimentación' ),
 	),
 	array(
-		'id'       => 'intelligence',
-		'name'     => 'Intelligence',
-		'kicker'   => 'Medición y datos',
-		'problem'  => 'Reportes que no explican el impacto comercial.',
-		'text'     => 'Convertimos los datos de marketing y ventas en tableros claros para decidir dónde invertir.',
-		'includes' => array( 'Dashboards ejecutivos', 'Medición del embudo y del recorrido del cliente', 'Atribución por canal y campaña', 'Seguimiento de CPL, CAC y ROAS' ),
-		'outcome'  => 'Información confiable para que la dirección decida.',
+		'id'   => 'intelligence',
+		'name' => 'Intelligence',
+		'text' => 'Convertimos tus datos en conocimiento: quiénes son tus clientes, qué necesitan y qué está funcionando. Así cada decisión tiene una razón.',
+		'tags' => array( 'Segmentación', 'Modelos predictivos', 'Dashboards', 'Atribución' ),
 	),
 	array(
-		'id'       => 'studio',
-		'name'     => 'Studio',
-		'kicker'   => 'Creatividad orientada a resultados',
-		'problem'  => 'Anuncios atractivos que no generan acción.',
-		'text'     => 'Creamos piezas pensadas para tu público, su etapa en el embudo y el objetivo de cada campaña.',
-		'includes' => array( 'Creativos estáticos y carruseles', 'Video y animación publicitaria', 'Copies y conceptos creativos', 'Diseño de landing pages' ),
-		'outcome'  => 'Comunicación alineada con tu estrategia comercial.',
+		'id'   => 'studio',
+		'name' => 'Studio',
+		'text' => 'Si aún no tienes una identidad, la creamos; si ya la tienes, la hacemos evolucionar. Después la llevamos a tus redes, sitio, campañas y experiencias digitales.',
+		'tags' => array( 'Identidad', 'Contenido', 'Redes sociales', 'Sitios web', 'Experiencias digitales' ),
 	),
 );
-?>
+?>?>
 <div class="hp-home hp-home--bleed hp-svcs">
 
 	<!-- PORTADA -->
@@ -69,13 +54,13 @@ $hp_servicios = array(
 				Servicios
 			</p>
 			<h1 class="hp-hero__title">
-				Cinco áreas, <span class="hp-gradient-text">un solo sistema de crecimiento.</span>
+				Cinco capacidades que <span class="hp-gradient-text">se potencian entre sí.</span>
 			</h1>
 			<p class="hp-hero__lead">
-				Puedes empezar por un área o integrarlas todas. Cada una resuelve una parte del crecimiento y se conecta con las demás.
+				Cada una resuelve una parte del camino. Puedes empezar por la que tu negocio necesita hoy.
 			</p>
 
-			<nav class="hp-svcs__index" aria-label="Áreas de servicio">
+			<nav class="hp-svcs__index" aria-label="Servicios">
 				<?php foreach ( $hp_servicios as $i => $svc ) : ?>
 					<a href="#<?php echo esc_attr( $svc['id'] ); ?>">
 						<span><?php echo (int) ( $i + 1 ); ?></span>
@@ -90,26 +75,19 @@ $hp_servicios = array(
 	<section class="hp-section hp-section--ink hp-svc-list">
 		<div class="hp-wrap">
 			<?php foreach ( $hp_servicios as $i => $svc ) : ?>
-				<article class="hp-svc" id="<?php echo esc_attr( $svc['id'] ); ?>">
-
+				<article class="hp-svc hp-svc--simple" id="<?php echo esc_attr( $svc['id'] ); ?>">
 					<div class="hp-svc__copy">
 						<p class="hp-svc__num"><?php echo (int) ( $i + 1 ); ?></p>
 						<h2 class="hp-svc__name"><?php echo esc_html( $svc['name'] ); ?></h2>
-						<p class="hp-svc__kicker"><?php echo esc_html( $svc['kicker'] ); ?></p>
-						<p class="hp-svc__problem"><span>Resuelve:</span> <?php echo esc_html( $svc['problem'] ); ?></p>
+					</div>
+					<div class="hp-svc__body">
 						<p class="hp-svc__text"><?php echo esc_html( $svc['text'] ); ?></p>
-					</div>
-
-					<div class="hp-svc__details">
-						<p class="hp-svc__label">Incluye</p>
-						<ul class="hp-svc__list">
-							<?php foreach ( $svc['includes'] as $item ) : ?>
-								<li><?php echo howpath_icon( 'check-circle' ); ?> <?php echo esc_html( $item ); ?></li>
+						<div class="hp-svc__tags">
+							<?php foreach ( $svc['tags'] as $tag ) : ?>
+								<span><?php echo esc_html( $tag ); ?></span>
 							<?php endforeach; ?>
-						</ul>
-						<p class="hp-svc__outcome"><span>Lo que obtienes</span><?php echo esc_html( $svc['outcome'] ); ?></p>
+						</div>
 					</div>
-
 				</article>
 			<?php endforeach; ?>
 		</div>
@@ -125,7 +103,7 @@ $hp_servicios = array(
 			<p class="hp-cta__text">Escríbenos y te ayudamos a definir el punto de partida.</p>
 			<div class="hp-actions hp-actions--center">
 				<a class="hp-btn hp-btn--primary hp-btn--lg" href="<?php echo esc_url( $hp_contacto ); ?>">
-					Contáctanos <?php echo howpath_icon( 'arrow-right' ); ?>
+					Conversemos <?php echo howpath_icon( 'arrow-right' ); ?>
 				</a>
 			</div>
 		</div>
