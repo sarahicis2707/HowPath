@@ -14,6 +14,7 @@ $hp_tel_link  = '+523311738240';
 $hp_whatsapp  = 'https://wa.me/523311738240';
 $hp_facebook  = 'https://www.facebook.com/HowPath/';
 $hp_instagram = 'https://www.instagram.com/how_path/';
+$hp_img       = plugins_url( 'assets/img/', dirname( __DIR__ ) . '/howpath-page.php' );
 
 $hp_faqs = array(
 	array( '¿Cómo inicio un proyecto con ustedes?', 'Escríbenos o llena el formulario. Empezamos con una conversación sobre tus objetivos y tu situación actual.' ),
@@ -27,17 +28,32 @@ $hp_faqs = array(
 	<!-- PORTADA -->
 	<section class="hp-hero hp-grid-bg hp-contact__hero">
 		<div class="hp-hero__vignette" aria-hidden="true"></div>
-		<div class="hp-wrap hp-svcs__intro">
-			<p class="hp-pill hp-pill--dark">
-				<span class="hp-pill__dot" aria-hidden="true"></span>
-				Conecta con nosotros
-			</p>
-			<h1 class="hp-hero__title">
-				Encontremos juntos <span class="hp-gradient-text">el camino</span>
-			</h1>
-			<p class="hp-hero__lead">
-				Cuéntanos en qué punto estás y qué quieres lograr. Empezamos por escucharte.
-			</p>
+		<div class="hp-wrap hp-hero__layout hp-hero__layout--photo">
+			<div class="hp-hero__copy">
+				<p class="hp-pill hp-pill--dark">
+					<span class="hp-pill__dot" aria-hidden="true"></span>
+					Conecta con nosotros
+				</p>
+				<h1 class="hp-hero__title">
+					Encontremos juntos <span class="hp-gradient-text">el camino</span>
+				</h1>
+				<p class="hp-hero__lead">
+					Cuéntanos en qué punto estás y qué quieres lograr. Empezamos por escucharte.
+				</p>
+			</div>
+
+			<figure class="hp-hero__photo">
+				<picture>
+					<source media="(max-width: 767px)" srcset="<?php echo esc_url( $hp_img . 'contacto-movil-800.webp' ); ?>" width="800" height="1000">
+					<img
+						src="<?php echo esc_url( $hp_img . 'contacto-1600.webp' ); ?>"
+						srcset="<?php echo esc_url( $hp_img . 'contacto-900.webp' ); ?> 900w, <?php echo esc_url( $hp_img . 'contacto-1600.webp' ); ?> 1600w"
+						sizes="(max-width: 1100px) 100vw, 58vw"
+						width="1600" height="900"
+						alt="Asesora explica una propuesta a un directivo que la escucha con atención frente a una laptop"
+						fetchpriority="high" decoding="async">
+				</picture>
+			</figure>
 		</div>
 	</section>
 
