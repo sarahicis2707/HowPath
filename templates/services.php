@@ -42,7 +42,7 @@ $hp_servicios = array(
 		'tags' => array( 'Identidad', 'Contenido', 'Redes sociales', 'Sitios web', 'Experiencias digitales' ),
 	),
 );
-?>?>
+?>
 <div class="hp-home hp-home--bleed hp-svcs">
 
 	<!-- PORTADA -->
