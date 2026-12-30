@@ -8,7 +8,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-$hp_email     = 'informacion.howpath@gmail.com';
+$hp_email     = 'info@howpath.com.mx';
 $hp_telefono  = '33 1173 8240';
 $hp_tel_link  = '+523311738240';
 $hp_whatsapp  = 'https://wa.me/523311738240';
