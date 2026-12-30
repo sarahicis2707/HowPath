@@ -47,7 +47,12 @@ $hp_faqs = array(
 
 			<div class="hp-contact__form">
 				<div class="hp-contact__form-body">
-					<?php echo do_shortcode( "[sureforms id='309']" ); ?>
+					<?php
+					$hp_form = do_shortcode( "[sureforms id='309']" );
+					// El botón de envío dice "Conversemos" en lugar del texto por defecto.
+					$hp_form = preg_replace( '/(srfm-submit[^>]*>(?:\s*<[^>]+>)*\s*)Enviar/u', '$1Conversemos', $hp_form, 1 );
+					echo $hp_form; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+					?>
 				</div>
 			</div>
 
